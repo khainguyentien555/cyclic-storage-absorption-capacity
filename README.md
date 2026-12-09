@@ -6,7 +6,7 @@
 
 Package version **v1.0.0** · Python · deterministic · no proprietary software required
 
-> **Status.** The associated article has been submitted to *IEEE Transactions on Smart Grid* and is under double-blind review. Until the review process ends and all co-authors approve public release, this repository should remain **private** (see [docs/GITHUB_RELEASE_CHECKLIST.md](docs/GITHUB_RELEASE_CHECKLIST.md)). Bibliographic fields that do not exist yet (volume, pages, DOI) are deliberately omitted rather than invented.
+> **Status.** The associated article has been submitted to *IEEE Transactions on Smart Grid* and is under peer review (single-anonymous, as for all IEEE PES Transactions). The package is released before the editorial decision so that the computational evidence can be inspected; if the revision changes any reported number, the package will be updated and the change recorded in [CHANGELOG.md](CHANGELOG.md). Bibliographic fields that do not exist yet (volume, pages, DOI) are deliberately omitted rather than invented.
 
 ---
 
@@ -149,7 +149,7 @@ Please cite the article and the package version you used; GitHub's “Cite this 
 
 ## License
 
-No open-source license has been granted yet; all rights are reserved by the authors pending co-author and institutional approval. Third-party benchmark data retain their original terms. See [LICENSE_NOTICE.md](LICENSE_NOTICE.md).
+Source code: **MIT** ([LICENSE](LICENSE)). Author-generated data, numerical results and documentation: **CC BY 4.0** ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)). Figures: all rights reserved until the article is published (they can be regenerated from the CC BY 4.0 data with the MIT-licensed scripts). Third-party benchmark data retain their original terms. Component-by-component scope: [LICENSE_NOTICE.md](LICENSE_NOTICE.md).
 
 ## Contact
 

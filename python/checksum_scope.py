@@ -13,7 +13,7 @@ COVERED_DIRS = (
     "workflow", "python", "tests", "data", "config", "environment",
     "results/reference", "figures/reference", "figures/source",
 )
-COVERED_FILES = ("VERSION", "CITATION.cff", "citation.bib", "requirements.txt")
+COVERED_FILES = ("VERSION", "CITATION.cff", "citation.bib", "requirements.txt", "LICENSE", "LICENSE-CC-BY-4.0.md")
 
 # Never hashed: runtime outputs, caches, the manifest itself
 EXCLUDED_PARTS = {"__pycache__", ".pytest_cache", ".git"}

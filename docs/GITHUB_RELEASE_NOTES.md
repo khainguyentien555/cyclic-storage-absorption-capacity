@@ -55,7 +55,7 @@ LinDistFlow screening under assumptions A1–A7 with AC as an ex-post benchmark;
 
 ### Citation and license
 
-Cite the article and this package version (see `CITATION.cff`). License status: see `LICENSE_NOTICE.md`.
+Cite the article and this package version (see `CITATION.cff`). Code: MIT (`LICENSE`); data, results and documentation: CC BY 4.0 (`LICENSE-CC-BY-4.0.md`); figures: see `LICENSE_NOTICE.md`.
 
 ### Release assets
 

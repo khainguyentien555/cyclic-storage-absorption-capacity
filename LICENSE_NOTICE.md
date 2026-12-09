@@ -1,28 +1,23 @@
 # License notice
 
-**Current status (v1.0.0): all rights reserved.** No open-source or open-data license has yet been granted for the material in this repository. Being able to view a repository on GitHub does not by itself grant permission to copy, modify or redistribute its contents.
+This repository combines software, data and documentation. Each component is licensed as follows.
 
-Until a license is added:
-
-* You may read and run the code to verify the results of the associated article.
-* Please contact the authors before reusing or redistributing any part of this repository.
-* Please cite the associated article and the package version when you refer to it.
+| Component | Paths | License |
+|---|---|---|
+| Source code written by the authors | `workflow/` (all `.py`), `python/`, `tests/`, `.github/workflows/` | **MIT** — see [LICENSE](LICENSE) |
+| Author-generated data and numerical results | `results/`, `data/published/`, `data/profiles/`, `config/`, `checksums/`, `environment/` | **CC BY 4.0** — see [LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md) |
+| Documentation | `README.md`, `docs/`, `CHANGELOG.md`, the per-directory `README.md` files, `CITATION.cff`, `citation.bib` | **CC BY 4.0** |
+| Figures | `figures/` | **All rights reserved** until the associated article is published; the published figures may then be subject to the publisher's copyright and reuse terms. Every figure can be regenerated from the CC BY 4.0 data with the MIT-licensed scripts. |
 
 ## Third-party material
 
 | Material | Origin | Terms |
 |---|---|---|
-| IEEE 33-bus feeder parameters (`workflow/code/ieee33_data.py`, `data/network/ieee33_*.csv`) | M. E. Baran and F. F. Wu, IEEE Trans. Power Delivery, 4(2), 1989 | published benchmark data, reproduced with attribution |
+| IEEE 33-bus feeder parameters (`workflow/code/ieee33_data.py`, `data/network/ieee33_*.csv`) | M. E. Baran and F. F. Wu, IEEE Trans. Power Delivery, 4(2), 1989 | published benchmark data, reproduced with attribution; not relicensed by the authors |
 | IEEE 69-bus feeder parameters (`workflow/code/ieee69_data.py`, `data/network/ieee69_*.csv`) | MATPOWER `case69.m` (BSD 3-clause license), after Baran and Wu, IEEE Trans. Power Delivery, 4(1), 1989 | MATPOWER BSD 3-clause terms; attribution to the original publication |
 
-No commercial software, solver binaries, license keys or publisher-owned files are included.
+The MIT license of `ieee33_data.py` and `ieee69_data.py` covers the authors' code (unit conversion, structure, comments), not the benchmark values themselves. No commercial software, solver binaries, license keys or publisher-owned files are included.
 
-## Intended licensing (requires approval by all co-authors and institutions)
+## How to attribute
 
-| Component | Proposed license |
-|---|---|
-| Source code (`workflow/`, `python/`, `tests/`) | MIT or BSD-3-Clause |
-| Author-generated data and numerical results (`results/`, `data/published/`) | CC BY 4.0 |
-| Documentation and author-created figures | CC BY 4.0, subject to the publisher's terms for figures that appear in the published article |
-
-When approved, add a `LICENSE` file (and, if components are licensed differently, a per-directory note) and update this notice.
+Cite the associated article and the package version you used (see [CITATION.cff](CITATION.cff)).

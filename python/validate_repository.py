@@ -28,7 +28,7 @@ from pathlib import Path
 from _common import make_parser, parse_root, read_version
 
 REQUIRED = [
-    "README.md", "CITATION.cff", "citation.bib", "CHANGELOG.md", "VERSION", "LICENSE_NOTICE.md",
+    "README.md", "CITATION.cff", "citation.bib", "CHANGELOG.md", "VERSION", "LICENSE", "LICENSE-CC-BY-4.0.md", "LICENSE_NOTICE.md",
     ".gitignore", ".gitattributes", "requirements.txt",
     "environment/ENVIRONMENT.md", "environment/requirements-lock.txt",
     "config/study_settings.json", "config/experiments.json",

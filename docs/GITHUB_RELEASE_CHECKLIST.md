@@ -2,15 +2,15 @@
 
 Tick an item only when the evidence named in the right-hand column exists.
 
-## A. Before making the repository public
+## A. Before making the repository public (permitted during review: IEEE PES Transactions use single-anonymous review)
 
 | ✓ | Item | Evidence |
 |---|---|---|
-| ☐ | The article review has ended (accepted) or the journal's double-blind policy explicitly allows a public, identifiable code link | editor decision letter |
+| ☐ | Review model confirmed as single-anonymous for this submission (no double-anonymous option selected at submission) | submission record |
 | ☐ | All co-authors approved public release of code, data and figures | written confirmation (e-mail) |
-| ☐ | License chosen and approved by co-authors and institutions; `LICENSE` added, `LICENSE_NOTICE.md` updated | commit |
+| ☑ | License chosen: MIT (code), CC BY 4.0 (data, results, documentation); figures reserved until publication — `LICENSE`, `LICENSE-CC-BY-4.0.md`, `LICENSE_NOTICE.md` | commit |
 | ☐ | Figures: publisher copyright/reuse terms checked after copyright transfer for `figures/reference/manuscript_final/` | IEEE author-reuse terms |
-| ☐ | Publication metadata completed (`docs/PUBLICATION_METADATA.md` §"To update on acceptance") | CITATION.cff valid; DOI resolves |
+| ☐ | (Before the v1.0.0 Release, not before going public) Publication metadata completed (`docs/PUBLICATION_METADATA.md` §"To update on acceptance") | CITATION.cff valid; DOI resolves |
 | ☐ | Manuscript anchors updated if the revision changed any number; full validation re-run | `MANUSCRIPT ANCHORS: PASS` |
 | ☐ | ORCID iDs added (optional but recommended) | CITATION.cff |
 

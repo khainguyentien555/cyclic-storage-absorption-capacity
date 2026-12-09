@@ -101,17 +101,17 @@
     },
     "t_path": {
       "reference_s": 0.0034308919999830323,
-      "reproduced_s": 0.003899789999877612,
+      "reproduced_s": 0.0055142600000124276,
       "compared": false
     },
     "t_ms": {
       "reference_s": 0.0071576440000171715,
-      "reproduced_s": 0.007590868000079354,
+      "reproduced_s": 0.008499306999993905,
       "compared": false
     },
     "t_ac": {
       "reference_s": 0.44416196800000307,
-      "reproduced_s": 0.6684701809999751,
+      "reproduced_s": 0.5623130070000002,
       "compared": false
     }
   },

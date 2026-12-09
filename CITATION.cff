@@ -3,7 +3,8 @@ message: >-
   If you use this reproducibility package, please cite the associated research
   article (preferred citation below) and the specific package version you used.
   The article is currently under review; bibliographic details will be completed
-  after acceptance.
+  after acceptance. Code: MIT; data, results and documentation: CC BY 4.0
+  (see LICENSE_NOTICE.md).
 type: software
 title: "Cyclic Storage Absorption Capacity (CSAC) — Reproducibility Package"
 abstract: >-
@@ -15,6 +16,9 @@ abstract: >-
   IEEE 33-bus and IEEE 69-bus studies, the 1,002-solve nonlinear AC benchmark
   and all six manuscript figures.
 version: "1.0.0"
+license:
+  - MIT
+  - CC-BY-4.0
 authors:
   - family-names: "Nguyen"
     given-names: "Tien-Khai"

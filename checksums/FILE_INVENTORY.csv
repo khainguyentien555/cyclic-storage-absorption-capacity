@@ -3,13 +3,15 @@ path,size_bytes,sha256,role,canonical_status,in_reference_manifest
 .github/workflows/generate-checksums.yml,1571,e487c099ba110bdada0f813d0e2ddc67c630de8b300164e0da49dfa7868fc857,documentation / repository configuration,PACKAGING,no
 .github/workflows/validate.yml,3745,ca6ec2657408cf1af102b92ad2299f20745f4b87c1ad6deae3bc7d5b0c47c7c1,documentation / repository configuration,PACKAGING,no
 .gitignore,661,adf0e329d8710f0ab1e2be555b8a498a7d4f061a5ffe036286ce70f31cf083f6,documentation / repository configuration,PACKAGING,no
-CHANGELOG.md,1666,16360303cd0e521789b1e972bdbbcee7e808f34df6239f42c536ba10c20e8857,documentation / repository configuration,PACKAGING,no
-CITATION.cff,2175,2a23f124ba8bba85200c655260fd98a1627abe5535f1958bdbc8fd71bfc6afa3,release metadata,PACKAGING,yes
-LICENSE_NOTICE.md,1780,c1edb4b6a7f75c8084a8a67b0f895641b9ba13287be248d503e0bc4f12ed547b,documentation / repository configuration,PACKAGING,no
-README.md,13227,5e9e80ae32c33170f35a9bae5f88e0d6f502a8211af880e608dd25bb7e05cb1f,documentation / repository configuration,PACKAGING,no
+CHANGELOG.md,2526,f4af6fe27410f45a8d6e1c0729b1214da341eacfa14a1c04e6467daf37ffab50,documentation / repository configuration,PACKAGING,no
+CITATION.cff,2287,7aefdbd0aeab04ebe378b06646095639441c11cc251e3fc5974e6d659e8c4cdb,release metadata,PACKAGING,yes
+LICENSE,1073,22567da5f4972a521ba2074d888b80dff0a17748317fa74b84805806769effe4,release metadata,PACKAGING,yes
+LICENSE-CC-BY-4.0.md,1022,47b9965b82502e2e38957c6ac801b017e04bd4f42c89a8137cbd50743d18ef5d,release metadata,PACKAGING,yes
+LICENSE_NOTICE.md,1891,35db73977f384a92358110390bdbacbdaf2612a1d2de015cd9f0add1522efbfb,documentation / repository configuration,PACKAGING,no
+README.md,13520,ae35f995d4ef4ae680e61347f9573092b3feb1af8f0a4bb6dc62e1990682c7b1,documentation / repository configuration,PACKAGING,no
 VERSION,6,59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03,release metadata,PACKAGING,yes
 checksums/FILE_INVENTORY.csv,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,documentation / repository configuration,PACKAGING,no
-checksums/REFERENCE_SHA256SUMS.txt,10123,9f09b2702476b56991bb5b1d66dbdecb03b3de02d65faeb72037235064285ed0,documentation / repository configuration,PACKAGING,no
+checksums/REFERENCE_SHA256SUMS.txt,10284,fb900e84c3e2bf2abdf56aa0cd172acf08cb5c8f9059c58043dd9ed2315f808e,documentation / repository configuration,PACKAGING,no
 citation.bib,901,cc8c4d0bdfedb36708896f1ab5aefb6562dc9171b605a963eb3f91b4b32f17e5,release metadata,PACKAGING,yes
 config/experiments.json,3933,d892291c0671fa1b9315ff4687b604031875146fa0d3a15bff50c77da2bf3e95,machine-readable study configuration / experiment manifest,PACKAGING,yes
 config/study_settings.json,1426,899e507cabd64f4c7fef037dc18dd914fc3c0e3dffe2610115ff9820933bf1e2,machine-readable study configuration / experiment manifest,PACKAGING,yes
@@ -23,13 +25,13 @@ data/profiles/evcs_station_utilisation.csv,542,bd2057d2b533e6968754806c7c255e3aa
 data/published/manuscript_anchors.csv,24412,2228fb289858a5b24681b204c5cf2c30b996c0d33135b3f56b6c0529b10cd89b,manuscript-transcribed numerical anchors (independent expected values),PACKAGING,yes
 docs/DATA_DICTIONARY.md,9942,d7a15002506ee8535c4c03629c5e5ef8d5fd30864e5c9604d7be8c2b4317ae1e,documentation / repository configuration,PACKAGING,no
 docs/DISCREPANCY_REGISTER.md,4897,c5594f3643dca0ab5ec1143cc4e82be63a963a2ef4537ebf902582fa67c73b42,documentation / repository configuration,PACKAGING,no
-docs/GITHUB_RELEASE_CHECKLIST.md,2961,1374d5c2966b00787a0f5239ca5a6ef71d47849197ea6a5e51db71b71b0d359b,documentation / repository configuration,PACKAGING,no
-docs/GITHUB_RELEASE_NOTES.md,4475,5073371ca34362ad061ac3d3ead8abe5852c5fc1ebab9f1ccc26ffe4040d11ad,documentation / repository configuration,PACKAGING,no
-docs/KNOWN_LIMITATIONS.md,3338,2bceab97330f1fede818d120b8f24981037d08ec1192264ee3965f67653f5b39,documentation / repository configuration,PACKAGING,no
+docs/GITHUB_RELEASE_CHECKLIST.md,3132,fad3ec1ce47aaf65d7546166567cd6225e4de94b65d22a90d9d9c112cc98e71b,documentation / repository configuration,PACKAGING,no
+docs/GITHUB_RELEASE_NOTES.md,4560,e31857257929401fbc7e93d712d92e934ca825e19066f6a5c746b33ff9b968c3,documentation / repository configuration,PACKAGING,no
+docs/KNOWN_LIMITATIONS.md,3403,aef0cb1e64fde22fa66ef55a5f2fe659a112aa65329a9c897251868716cf2f07,documentation / repository configuration,PACKAGING,no
 docs/NUMERICAL_LINEAGE.md,7082,74041f2de22e06eb45f4d1aa4a5dde05006a51f47d1b6b90c548fe08f487d421,documentation / repository configuration,PACKAGING,no
 docs/PAPER_TO_CODE_MAP.md,9166,1b91fba3cf7caa219af84797a64821bcc1af7da1cc5f29c3e454ec5e392ab9c2,documentation / repository configuration,PACKAGING,no
 docs/PROVENANCE_AND_EXCLUSIONS.md,7116,58411d6bf3ba9ebe6320260562d754dd9434f51fcc6781cc470eb6061e12af32,documentation / repository configuration,PACKAGING,no
-docs/PUBLICATION_METADATA.md,3506,4390edbd2332e21cbad4fc5ee95f6f6bfda175ac49b197784abf5b1c01ba3220,documentation / repository configuration,PACKAGING,no
+docs/PUBLICATION_METADATA.md,3982,8a42bf4fd782bbefda45dafcf425198d120c550361b3fdb38cc31828e3c73068,documentation / repository configuration,PACKAGING,no
 docs/REPRODUCIBILITY.md,6472,5176d316d7e742b5d4b2f461d03c25917b0447b08049ac5c677b2c19c0df8fb5,documentation / repository configuration,PACKAGING,no
 docs/VALIDATION_PROTOCOL.md,5903,1fd6472054bafa657ff60d10198afc987f5854af76ae4ca2bdeec1ae40e2450b,documentation / repository configuration,PACKAGING,no
 environment/ENVIRONMENT.md,2968,c8e970b4052cd3a4259625955910c2965d1050a90b468debdc4c986a2308c9a0,computational-environment record,PACKAGING,yes
@@ -64,14 +66,14 @@ figures/reference/manuscript_final/Fig5.svg,117197,3c0ded42758c09265a31dc082b094
 figures/reference/manuscript_final/Fig6.svg,74605,48baed7a97aa14badb2972587e07288774073195b5d92233658456d0173ccc19,final manuscript figure as submitted (manually composed),CONFIRMED_CANONICAL,yes
 figures/source/figure_composition_source.pptx,337508,08dec5db7533a42e7e0b46f1f7c2045847a5c928d08f455a31e56dd797013f42,editable figure-composition source,CONFIRMED_CANONICAL,yes
 python/_common.py,1989,4a57e469c92662bda5d7d4545123cede154ddc2d8b0f1c6054b52a8b25c18296,"repository validation and replay tooling (new, v1.0.0)",PACKAGING,yes
-python/checksum_scope.py,3487,887204f6b16e39fd77bf25782b75f470163d803cd59cfede21a34d8ba50f0869,"repository validation and replay tooling (new, v1.0.0)",PACKAGING,yes
+python/checksum_scope.py,3522,708499a9eeeb28bb2a125f9794eee4d593329fbea2ae711525572b5d33e77530,"repository validation and replay tooling (new, v1.0.0)",PACKAGING,yes
 python/compare_reproduced_results.py,6165,d8ba1d91cc16f822c97520cf69e24c532f7988da2df98c67fdb741a2bb0230a0,"repository validation and replay tooling (new, v1.0.0)",PACKAGING,yes
 python/csac_quantities.py,14177,5169d0c9f178eeac5d80e3054569e3828565df2f328c5c8ee1e120cc82797fa4,"repository validation and replay tooling (new, v1.0.0)",PACKAGING,yes
 python/export_network_data.py,6037,64fc63f2fda3262554ece936262cb9d2b96aee7f75968067b7f4a3155e70125c,"repository validation and replay tooling (new, v1.0.0)",PACKAGING,yes
 python/generate_checksums.py,2582,3b7acac039090926339a63b6ae2269b3e891a4543a954402c42502e9a683ece4,"repository validation and replay tooling (new, v1.0.0)",PACKAGING,yes
 python/reproduce.py,6403,b514d25d422fb714e4790a0b90d2d92db328c6c46226b3485f177d2d0b35d087,"repository validation and replay tooling (new, v1.0.0)",PACKAGING,yes
 python/validate_manuscript_anchors.py,4040,8004083ac625db57f7e89774eeb184d130a2c4057d7e5a9a70c30007cdc4125a,"repository validation and replay tooling (new, v1.0.0)",PACKAGING,yes
-python/validate_repository.py,11104,3665e2c87e1b63566d0d087402312aceb465a1ba9b2608c09d02b17919494bee,"repository validation and replay tooling (new, v1.0.0)",PACKAGING,yes
+python/validate_repository.py,11139,75df57a9aaeaa7168566b92e92bdd006cb729c3d49b18b6d2392ecf71bc04389,"repository validation and replay tooling (new, v1.0.0)",PACKAGING,yes
 python/verify_checksums.py,2991,461fbe5905d355408382b6b1bdef95a48121f4f99c03054a4256d3661fa6b3c9,"repository validation and replay tooling (new, v1.0.0)",PACKAGING,yes
 requirements.txt,430,4753182a489b5241974466f22c5007a6bc9fec39608b4e80195e38a3bfd7505b,release metadata,PACKAGING,yes
 results/reference/README.md,1083,42796cd725bf31e3b76d34822c7579ed7f17b86c1ce5812d9cad088de3166ec0,reference documentation,PACKAGING,yes
@@ -93,18 +95,18 @@ results/reference/figure_data/fig06/fig06_data.csv,1618,84fc9a2a6218a33fe83c7dfe
 results/reference/figure_data/fig06/fig06_solve_counts.csv,78,600e19fe49fbe75ecf765ec77c58302e3069d09a2e409949086d00e703905c37,frozen canonical numerical output (figure tables),CONFIRMED_CANONICAL,yes
 results/validation/README.md,349,1d3c964b5d9f1f26aa219d7ba568a0bdde84ce102eb5d6adeaff5011c35b6a96,documentation / repository configuration,PACKAGING,no
 results/validation/release-v1.0.0/README.md,1502,bec581640a4c18d7be1c1b0200f148cdbf1384149a6cbd28f4873129b74ea511,documentation / repository configuration,PACKAGING,no
-results/validation/release-v1.0.0/cpython-3.11.log,3889,dfe74bc416964f9f84a9a9fcae8620eb2992ca7bb1be4450e1e76c2aeff926d1,documentation / repository configuration,PACKAGING,no
+results/validation/release-v1.0.0/cpython-3.11.log,3890,3b9989ad54d16a7143fafe4203e8d312d115524b3c3ac3b48e5f03bf637b9163,documentation / repository configuration,PACKAGING,no
 results/validation/release-v1.0.0/cpython-3.11_manuscript_anchor_report.json,95422,688a8bab9bd0d3eca53acfd8ab7263fd42193110937c2c0356350835c0b0f01b,documentation / repository configuration,PACKAGING,no
-results/validation/release-v1.0.0/cpython-3.11_reproduction_comparison.json,2675,3a54771c3b4f12fbaba6515925c291de1f307009119ac388d3acdb861913502c,documentation / repository configuration,PACKAGING,no
-results/validation/release-v1.0.0/cpython-3.11_run_manifest.json,1539,e4ac4199a6cebe894148414217e81b472e7d84215c4b6c3292efb552d28f60d0,documentation / repository configuration,PACKAGING,no
-results/validation/release-v1.0.0/cpython-3.12.log,3888,4b1ef41711bba8876db13ab5f129eda47cd39d430f4799db69ddbe729d57297a,documentation / repository configuration,PACKAGING,no
+results/validation/release-v1.0.0/cpython-3.11_reproduction_comparison.json,2676,a4a26e55b20cf9376e50bedd407f3c15c2af70cd67ffca8f8df202d4d09998c3,documentation / repository configuration,PACKAGING,no
+results/validation/release-v1.0.0/cpython-3.11_run_manifest.json,1539,f8b0d80029208ae6138cec53a52d97171d9ab4182e831a65e29b658787ed41db,documentation / repository configuration,PACKAGING,no
+results/validation/release-v1.0.0/cpython-3.12.log,3889,7c683eeb75092f3ea34e0efe6cc26ba516a651654d61e0abe1aea2735bbf0010,documentation / repository configuration,PACKAGING,no
 results/validation/release-v1.0.0/cpython-3.12_manuscript_anchor_report.json,95422,688a8bab9bd0d3eca53acfd8ab7263fd42193110937c2c0356350835c0b0f01b,documentation / repository configuration,PACKAGING,no
-results/validation/release-v1.0.0/cpython-3.12_reproduction_comparison.json,2675,957abbf25de8f9f3d4b3c14e12a5076328e451f5a0d3a42ee19f97268c48ed27,documentation / repository configuration,PACKAGING,no
-results/validation/release-v1.0.0/cpython-3.12_run_manifest.json,1536,64217e58f2b05cc04d35a5cd701a5a32180ab4c554a3b5ce2eb4f9bf64882624,documentation / repository configuration,PACKAGING,no
-results/validation/release-v1.0.0/cpython-3.13.log,3889,978d2979fcb68d7b37bdac50ff7538634a34a02dad95eff23ec349b7daf3b586,documentation / repository configuration,PACKAGING,no
+results/validation/release-v1.0.0/cpython-3.12_reproduction_comparison.json,2673,79f372ef7970dbe7687e67a20ce36d6b51010b7b4d5fc1221e080b3f03158fca,documentation / repository configuration,PACKAGING,no
+results/validation/release-v1.0.0/cpython-3.12_run_manifest.json,1538,ccc1aebb143c1a40838c068cc69277ccf21f9c2d633378de7902beccee398fa1,documentation / repository configuration,PACKAGING,no
+results/validation/release-v1.0.0/cpython-3.13.log,3890,c6c1e82536239fb15bdf02c5b7d76502fed7a1505a83dc75271755aaffe4fb64,documentation / repository configuration,PACKAGING,no
 results/validation/release-v1.0.0/cpython-3.13_manuscript_anchor_report.json,95422,688a8bab9bd0d3eca53acfd8ab7263fd42193110937c2c0356350835c0b0f01b,documentation / repository configuration,PACKAGING,no
-results/validation/release-v1.0.0/cpython-3.13_reproduction_comparison.json,2675,2b71f33358e2b3d091e95b7e48f8f7ebf2ac00e4cf92184d7e681b7d07661867,documentation / repository configuration,PACKAGING,no
-results/validation/release-v1.0.0/cpython-3.13_run_manifest.json,1539,b3ec59b399419968b520fba7901ec897533bd3769da2e26a06f1849ee5628ebc,documentation / repository configuration,PACKAGING,no
+results/validation/release-v1.0.0/cpython-3.13_reproduction_comparison.json,2674,b2c16a70ac75257f11ac112e4d1aba0a6a19796480474578432527ceba9da10c,documentation / repository configuration,PACKAGING,no
+results/validation/release-v1.0.0/cpython-3.13_run_manifest.json,1538,41f34a71c22fbc983eb37882e35d3571180bccef7f804ef69b2c4ba8ee96e5da,documentation / repository configuration,PACKAGING,no
 tests/conftest.py,466,e59f9fc211ad97bafa8de6c163c36b1e0cbb68d17364d5bcd7eba5e1c5e27097,"independent numerical tests (new, v1.0.0)",PACKAGING,yes
 tests/test_ac_benchmark_certificates.py,2595,d47b8b2a70bd3ac269149ad3273e963099e79a8436ef27f2d720936c003f1ff9,"independent numerical tests (new, v1.0.0)",PACKAGING,yes
 tests/test_independent_reimplementation.py,5424,77669540893d43d61398bf766c7c9b1997934b925d411839fcc621bf9140fe2b,"independent numerical tests (new, v1.0.0)",PACKAGING,yes

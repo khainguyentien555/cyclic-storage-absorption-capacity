@@ -27,4 +27,4 @@
 * Four minor inconsistencies (code labels, docstrings, one Table II cell, a stale internal checksum list) and one excluded stale figure set are documented in `docs/DISCREPANCY_REGISTER.md`. None affects a reported number.
 * The canonical in-workflow validator (`workflow/validate_package.py`) contains some engine-derived expected values; it is treated as a regression test. Independent evidence is provided by the manuscript-anchor validator and the test suite.
 * Publication metadata are incomplete until the article is accepted (no DOI, volume, pages); see `docs/PUBLICATION_METADATA.md`.
-* No open-source license has been granted yet (`LICENSE_NOTICE.md`).
+* Figures are not openly licensed until the article is published (`LICENSE_NOTICE.md`); code is MIT and data/documentation CC BY 4.0.

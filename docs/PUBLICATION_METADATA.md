@@ -10,7 +10,8 @@ Source of every field: the final submitted manuscript (version of 30 September 2
 | Affiliations | T.-K. Nguyen and T.-N. Le: Dept. of Electrical and Electronics Engineering, Ho Chi Minh City University of Technology and Engineering (HCMUTE), Vietnam · T.-M.-C. Le: School of Electrical and Electronic Engineering, Hanoi University of Science and Technology (HUST), Vietnam · H.-M.-V. Nguyen: Dept. of Urban Infrastructure Engineering, University of Architecture Ho Chi Minh City (UAH), Vietnam | manuscript footnote |
 | Funding acknowledgement | HCMUTE, HUST and UAH, Vietnam | manuscript footnote |
 | Venue | IEEE Transactions on Smart Grid | submission record (manuscript template and cover letter) |
-| Status | submitted 30 September 2026; under double-blind review | manuscript footnote; author records |
+| Status | submitted 30 September 2026; under peer review | manuscript footnote; author records |
+| Peer-review model | single-anonymous: reviewers know the authors' identities (IEEE PES Transactions policy; PES requires author names and affiliations on the first page of submitted manuscripts) | IEEE PES Transactions Reviewer and Associate Editor Guidelines; PES FAQs for Transactions Authors |
 | Manuscript ID | not recorded in the archive (the template placeholder is still present in the author copy) | — |
 | Year, volume, issue, pages / article number | not yet assigned | — |
 | Article DOI | not yet assigned | — |
@@ -23,13 +24,12 @@ Source of every field: the final submitted manuscript (version of 30 September 2
 
 `CITATION.cff` lists **Tien-Khai Nguyen** as the creator of the software package (computational lead and maintainer) and the four manuscript authors, in manuscript order, in `preferred-citation`. The two lists are allowed to differ by design (CFF 1.2.0). **Author confirmation required:** whether co-authors who contributed code or data should be added as package authors, and ORCID iDs for all.
 
-## Double-blind review
+## Public release during review
 
-The manuscript states that the exact branch limits and the full utilisation vector are provided in the reproducibility package. While the article is under double-blind review:
+The journal uses single-anonymous review, so a public, identifiable repository does not compromise the review process. IEEE's article-sharing policy also permits authors to post the submitted version of an article on personal or institutional websites and on preprint servers. The repository can therefore be public before the editorial decision once **all co-authors have approved** its release. Until the article is accepted:
 
-* keep this repository **private**;
-* if reviewers need access, share an **anonymised copy** (author names, affiliations, URLs and document properties removed, e.g. through an anonymising mirror service or a ZIP uploaded as review supplementary material) and only if the journal's double-blind policy allows it;
-* do not cite the GitHub URL in the review version of the manuscript.
+* do not create the `v1.0.0` GitHub Release, tag or Zenodo record (bibliographic metadata are incomplete and the revision may change numbers);
+* if the revision changes any reported number, update `data/published/manuscript_anchors.csv`, re-run the full validation and record the change in `CHANGELOG.md`.
 
 ## To update on acceptance (before tagging the public release)
 

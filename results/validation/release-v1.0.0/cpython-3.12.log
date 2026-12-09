@@ -1,14 +1,14 @@
 # Release validation — cpython-3.12
-# date_utc: 2026-12-09T07:49:23Z
+# date_utc: 2026-12-09T09:34:00Z
 # python: 3.12.3 Linux-6.18.44-fc-v1422-x86_64-with-glibc2.39
 # packages: numpy 2.5.5 pandas 3.1.2 matplotlib 3.11.2 scipy 1.18.1 pytest 9.2.0
 
 $ python python/verify_checksums.py
-CHECKSUM VALIDATION: PASS — 97/97 files verified, 0 unlisted in scope
+CHECKSUM VALIDATION: PASS — 99/99 files verified, 0 unlisted in scope
 [exit 0]
 
 $ python python/validate_repository.py
-[PASS] S1 required files (50/50)
+[PASS] S1 required files (52/52)
 [PASS] S2 version consistency (v1.0.0)
 [PASS] S3 input-data invariants ieee33: 33 buses, 32 branches, connected=True, A7 nonneg loads=True; ieee69: 69 buses, 68 branches, connected=True, A7 nonneg loads=True; 24-h profile complete=True
 [PASS] S4 reference tables readable (13 tables)
@@ -23,11 +23,11 @@ REPOSITORY VALIDATION: PASS (11/11)
 [exit 0]
 
 $ python python/reproduce.py
-[PASS] build_all_figures.py  (14.4 s)
-[PASS] fig02/fig02a.py  (1.6 s)
-[PASS] code/sensitivity_33bus_ms.py  (0.2 s)
-[PASS] code/run_csac_69bus_v2.py  (0.2 s)
-[PASS] code/evcs_duty.py  (0.1 s)
+[PASS] build_all_figures.py  (21.1 s)
+[PASS] fig02/fig02a.py  (2.1 s)
+[PASS] code/sensitivity_33bus_ms.py  (0.4 s)
+[PASS] code/run_csac_69bus_v2.py  (0.3 s)
+[PASS] code/evcs_duty.py  (0.2 s)
 Run manifest: results/reproduced/run_manifest.json
 [PASS] fig01/fig01_certificate_data.csv         max|diff|=0  byte-identical=True
 [PASS] fig01/fig01_headroom_data.csv            max|diff|=0  byte-identical=True
@@ -49,7 +49,7 @@ Run manifest: results/reproduced/run_manifest.json
 [PASS] bench_arrays.npz:P_ac      max|diff|=0
 [PASS] bench_arrays.npz:P_abs_ms  max|diff|=0
 [PASS] bench_arrays.npz:fbs_calls max|diff|=0
-[INFO] timings (s, not compared): reference t_ac=0.444, reproduced t_ac=0.550
+[INFO] timings (s, not compared): reference t_ac=0.444, reproduced t_ac=0.815
 [PASS] canonical validate_package.py: 122/122
 REPRODUCTION COMPARISON: PASS
 [exit 0]
@@ -66,15 +66,15 @@ Manuscript-anchor validation (expected = final manuscript; observed = fresh engi
    17/17   Sec. IV-E / Fig. 5
    18/18   Sec. IV-F / Fig. 6
 ====================================================================================
-MANUSCRIPT ANCHORS: PASS (214/214) — engine recomputation 1.22 s
+MANUSCRIPT ANCHORS: PASS (214/214) — engine recomputation 1.57 s
 [exit 0]
 
 $ python -m pytest -q -p no:cacheprovider tests
 ..........................................                               [100%]
-42 passed in 7.19s
+42 passed in 11.24s
 [exit 0]
 
 $ python python/verify_checksums.py   # after replay
-CHECKSUM VALIDATION: PASS — 97/97 files verified, 0 unlisted in scope
+CHECKSUM VALIDATION: PASS — 99/99 files verified, 0 unlisted in scope
 [exit 0]
 # OVERALL: PASS

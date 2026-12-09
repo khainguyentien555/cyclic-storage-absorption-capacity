@@ -1,6 +1,6 @@
 {
   "package_version": "1.0.0",
-  "started_utc": "2026-12-09T07:49:51+00:00",
+  "started_utc": "2026-12-09T09:34:51+00:00",
   "environment": {
     "python": "3.13.18",
     "implementation": "CPython",
@@ -15,28 +15,28 @@
     {
       "stage": "workflow/build_all_figures.py (stages 1-4)",
       "exit_code": 0,
-      "seconds": 18.85,
+      "seconds": 24.46,
       "log": "results/reproduced/logs/01_build_all_figures.log"
     },
     {
       "stage": "workflow/fig02/fig02a.py",
       "purpose": "Fig. 2(a) panel used in the final composite",
       "exit_code": 0,
-      "seconds": 2.45,
+      "seconds": 2.72,
       "log": "results/reproduced/logs/02_fig02a.log"
     },
     {
       "stage": "workflow/code/sensitivity_33bus_ms.py",
       "purpose": "Table II sensitivity study",
       "exit_code": 0,
-      "seconds": 0.32,
+      "seconds": 0.22,
       "log": "results/reproduced/logs/03_sensitivity_33bus_ms.log"
     },
     {
       "stage": "workflow/code/run_csac_69bus_v2.py",
       "purpose": "IEEE 69-bus validation and gate stress (Sec. IV-D)",
       "exit_code": 0,
-      "seconds": 0.26,
+      "seconds": 0.3,
       "log": "results/reproduced/logs/04_run_csac_69bus_v2.log"
     },
     {
@@ -47,6 +47,6 @@
       "log": "results/reproduced/logs/05_evcs_duty.log"
     }
   ],
-  "finished_utc": "2026-12-09T07:50:13+00:00",
+  "finished_utc": "2026-12-09T09:35:19+00:00",
   "all_stages_passed": true
 }
