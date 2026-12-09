@@ -1,0 +1,4 @@
+bus,bus_type,e_csac_mwh,e_ac_mwh
+27,charger-limited,3.8,3.8
+16,transition,3.21633,3.004004
+18,voltage-limited,2.659532,2.456177

@@ -1,0 +1,13 @@
+bus,bus_type,duty_name,duty_value_mwh,or_percent,screen_verdict,ac_verdict,outcome
+27,charger-limited,2.0 (controlled),2.0,-47.4,pass,pass,pass
+27,charger-limited,2.821 (EVCS-driven),2.821052631578947,-25.8,pass,pass,pass
+27,charger-limited,3.2 (controlled),3.2,-15.8,pass,pass,pass
+27,charger-limited,5.0 (controlled),5.0,31.6,fail,fail,fail
+16,transition,2.0 (controlled),2.0,-37.8,pass,pass,pass
+16,transition,2.821 (EVCS-driven),2.821052631578947,-12.3,pass,pass,pass
+16,transition,3.2 (controlled),3.2,-0.5,pass,fail,screen-pass / AC-fail
+16,transition,5.0 (controlled),5.0,55.5,fail,fail,fail
+18,voltage-limited,2.0 (controlled),2.0,-24.8,pass,pass,pass
+18,voltage-limited,2.821 (EVCS-driven),2.821052631578947,6.1,fail,fail,fail
+18,voltage-limited,3.2 (controlled),3.2,20.3,fail,fail,fail
+18,voltage-limited,5.0 (controlled),5.0,88.0,fail,fail,fail

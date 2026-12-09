@@ -1,0 +1,124 @@
+{
+  "policy": {
+    "atol": 1e-09,
+    "rtol": 1e-09
+  },
+  "csv": {
+    "fig01/fig01_certificate_data.csv": {
+      "byte_identical": true,
+      "max_abs_diff": 0.0,
+      "problems": []
+    },
+    "fig01/fig01_headroom_data.csv": {
+      "byte_identical": true,
+      "max_abs_diff": 0.0,
+      "problems": []
+    },
+    "fig02/fig02_panel_a_data.csv": {
+      "byte_identical": true,
+      "max_abs_diff": 0.0,
+      "problems": []
+    },
+    "fig02/fig02_panel_b_data.csv": {
+      "byte_identical": true,
+      "max_abs_diff": 0.0,
+      "problems": []
+    },
+    "fig03/fig03_data.csv": {
+      "byte_identical": true,
+      "max_abs_diff": 0.0,
+      "problems": []
+    },
+    "fig04/fig04_panel_a_data.csv": {
+      "byte_identical": true,
+      "max_abs_diff": 0.0,
+      "problems": []
+    },
+    "fig04/fig04_panel_b_data.csv": {
+      "byte_identical": true,
+      "max_abs_diff": 0.0,
+      "problems": []
+    },
+    "fig05/fig05_duties.csv": {
+      "byte_identical": true,
+      "max_abs_diff": 0.0,
+      "problems": []
+    },
+    "fig05/fig05_panel_a_data.csv": {
+      "byte_identical": true,
+      "max_abs_diff": 0.0,
+      "problems": []
+    },
+    "fig05/fig05_panel_b_data.csv": {
+      "byte_identical": true,
+      "max_abs_diff": 0.0,
+      "problems": []
+    },
+    "fig05/fig05_station_duty.csv": {
+      "byte_identical": true,
+      "max_abs_diff": 0.0,
+      "problems": []
+    },
+    "fig06/fig06_data.csv": {
+      "byte_identical": true,
+      "max_abs_diff": 0.0,
+      "problems": []
+    },
+    "fig06/fig06_solve_counts.csv": {
+      "byte_identical": true,
+      "max_abs_diff": 0.0,
+      "problems": []
+    }
+  },
+  "npz": {
+    "buses": {
+      "max_abs_diff": 0.0,
+      "passed": true
+    },
+    "E_path": {
+      "max_abs_diff": 0.0,
+      "passed": true
+    },
+    "E_ms": {
+      "max_abs_diff": 0.0,
+      "passed": true
+    },
+    "E_ac": {
+      "max_abs_diff": 0.0,
+      "passed": true
+    },
+    "P_ac": {
+      "max_abs_diff": 0.0,
+      "passed": true
+    },
+    "P_abs_ms": {
+      "max_abs_diff": 0.0,
+      "passed": true
+    },
+    "fbs_calls": {
+      "max_abs_diff": 0.0,
+      "passed": true
+    },
+    "t_path": {
+      "reference_s": 0.0034308919999830323,
+      "reproduced_s": 0.003841363999981695,
+      "compared": false
+    },
+    "t_ms": {
+      "reference_s": 0.0071576440000171715,
+      "reproduced_s": 0.007681762999936836,
+      "compared": false
+    },
+    "t_ac": {
+      "reference_s": 0.44416196800000307,
+      "reproduced_s": 0.5503055750000385,
+      "compared": false
+    }
+  },
+  "canonical_validator": {
+    "passed": 122,
+    "total": 122,
+    "all_passed": true
+  },
+  "status": "PASS"
+}

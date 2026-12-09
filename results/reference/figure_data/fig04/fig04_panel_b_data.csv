@@ -1,0 +1,4 @@
+lam,full_ms_gate,domain,n_candidate_gate_pass,n_candidates,violating_buses,min_background_voltage_ld,min_background_voltage_ac
+1.0,PASS,sizing,68,68,,0.95951,0.95778
+1.2,FAIL,remediation,63,68,61-65,0.94695,0.94435
+1.4,FAIL,remediation,61,68,59-65,0.93421,0.93054

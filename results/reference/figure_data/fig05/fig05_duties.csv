@@ -1,0 +1,5 @@
+duty_name,duty_value_mwh,duty_class
+2.0 (controlled),2.0,controlled
+2.821 (EVCS-driven),2.821052631578947,EVCS-driven
+3.2 (controlled),3.2,controlled
+5.0 (controlled),5.0,controlled

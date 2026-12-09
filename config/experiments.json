@@ -1,0 +1,65 @@
+{
+  "_comment": "Machine-readable experiment manifest for the CSAC study. Every manuscript experiment is listed with its canonical script, fixed parameters, outputs and the manuscript items it supports. Paths are repository-relative; scripts run inside the disposable replay workspace created by python/reproduce.py.",
+  "package_version": "1.0.0",
+  "common": {
+    "model": "lossless radial LinDistFlow screening model (assumptions A1-A7, Sec. II-A)",
+    "ac_reference": "forward-backward sweep (FBS) power flow, workflow/code/fbs_solver.py",
+    "stochastic_components": "none (all experiments are deterministic; no random seeds are required)",
+    "settings_file": "config/study_settings.json"
+  },
+  "experiments": [
+    {
+      "id": "E1-33bus-baseline-and-ac-benchmark",
+      "script": "workflow/code/monitored_set_benchmark_v2.py",
+      "feeder": "IEEE 33-bus",
+      "parameters": {"V0_pu": 1.02, "lambda": 1.0, "window": "22:00-06:00 (8 h)", "P_B_MW": 0.50, "eta_c": 0.95, "monitored_set": ["full", "candidate"], "ac_bisection_tolerance_MW": 0.0005},
+      "outputs": ["code/outputs/bench_arrays.npz"],
+      "reference": "results/reference/benchmark/bench_arrays.npz",
+      "manuscript_items": ["Sec. IV-B", "Sec. IV-F", "Fig. 6", "Abstract"]
+    },
+    {
+      "id": "E2-figure-table-export",
+      "script": "workflow/data_export/export_all_data.py",
+      "feeder": "IEEE 33-bus and IEEE 69-bus",
+      "parameters": {"source": "canonical engine and E1 benchmark arrays"},
+      "outputs": ["fig01/*.csv", "fig02/*.csv", "fig03/*.csv", "fig04/*.csv", "fig05/*.csv", "fig06/*.csv"],
+      "reference": "results/reference/figure_data/",
+      "manuscript_items": ["Fig. 1", "Fig. 2", "Fig. 3", "Fig. 4", "Fig. 5", "Fig. 6"]
+    },
+    {
+      "id": "E3-33bus-sensitivity",
+      "script": "workflow/code/sensitivity_33bus_ms.py",
+      "feeder": "IEEE 33-bus",
+      "parameters": {"window_h": [6, 8, 10], "lambda": [0.70, 1.00, 1.15], "P_B_MW": [0.25, 0.50, 1.00], "V0_stress_pu": 1.00, "n_diff_threshold_MWh": 1e-6},
+      "outputs": ["code/outputs/sensitivity_ms.csv"],
+      "reference": "data/published/manuscript_anchors.csv (Table II rows)",
+      "manuscript_items": ["Table II", "Sec. IV-C", "Fig. 3"]
+    },
+    {
+      "id": "E4-69bus-validation-and-gate-stress",
+      "script": "workflow/code/run_csac_69bus_v2.py",
+      "feeder": "IEEE 69-bus",
+      "parameters": {"canonical_check": {"V0_pu": 1.00, "load": "rated"}, "lambda": [1.0, 1.2, 1.4], "V0_pu": 1.02},
+      "outputs": ["console log (results/reproduced/logs/04_run_csac_69bus_v2.log)"],
+      "reference": "data/published/manuscript_anchors.csv (Sec. IV-D rows); results/reference/figure_data/fig04/",
+      "manuscript_items": ["Table I", "Sec. IV-D", "Fig. 4"],
+      "known_issue": "docs/DISCREPANCY_REGISTER.md D1"
+    },
+    {
+      "id": "E5-evcs-station-duty-and-verdicts",
+      "script": "workflow/code/evcs_duty.py",
+      "feeder": "IEEE 33-bus",
+      "parameters": {"station": "6 x 150 kW", "duty_hours": "06:00-21:00", "eta_D": 0.95, "P_cap_rule": "P_peak - P_B", "reference_cap_MW": 0.40, "controlled_duties_MWh": [2.0, 3.2, 5.0]},
+      "outputs": ["console log (results/reproduced/logs/05_evcs_duty.log)"],
+      "reference": "data/published/manuscript_anchors.csv (Sec. IV-E rows); results/reference/figure_data/fig05/",
+      "manuscript_items": ["Sec. IV-E", "Eq. (13)", "Fig. 5"]
+    },
+    {
+      "id": "E6-figures",
+      "script": ["workflow/fig01/fig01.py", "workflow/fig02/fig02.py", "workflow/fig02/fig02a.py", "workflow/fig03/fig03.py", "workflow/fig04/fig04.py", "workflow/fig05/fig05.py", "workflow/fig06/fig06.py"],
+      "outputs": ["figures/regenerated/*.svg|pdf|png"],
+      "reference": "figures/reference/generated/ (script outputs) and figures/reference/manuscript_final/ (submitted, manually composed)",
+      "manuscript_items": ["Fig. 1", "Fig. 2", "Fig. 3", "Fig. 4", "Fig. 5", "Fig. 6"]
+    }
+  ]
+}

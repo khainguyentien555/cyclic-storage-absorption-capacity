@@ -1,0 +1,121 @@
+# Reproducibility instructions
+
+These instructions start from a clean clone (or from the extracted release ZIP) and end with every number, table and figure of the article recomputed and compared with the frozen references. Every command is run from the repository root.
+
+## 1. Requirements
+
+| Item | Requirement |
+|---|---|
+| Operating system | Linux, macOS or Windows (CI covers Ubuntu 24.04 and Windows) |
+| Python | CPython 3.11, 3.12 or 3.13 (tested) |
+| Packages | `numpy`, `pandas`, `matplotlib`; `scipy` and `pytest` for the test suite — see `requirements.txt` |
+| Commercial software | none (no MATLAB, CPLEX, Gurobi or PowerWorld is used by this study) |
+| Hardware | any; the full workflow takes ≈ 15 s and < 500 MB RAM |
+| Network | only for installing packages |
+
+## 2. Environment set-up
+
+```bash
+python -m venv .venv
+# Linux/macOS:            source .venv/bin/activate
+# Windows (PowerShell):   .venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+For the exact package set used to validate v1.0.0 (CPython 3.12):
+
+```bash
+python -m pip install -r environment/requirements-lock.txt
+```
+
+## 3. Verify archival integrity (seconds)
+
+```bash
+python python/verify_checksums.py
+```
+
+Expected last line: `CHECKSUM VALIDATION: PASS — N/N files verified, 0 unlisted in scope`. On Linux/macOS the same manifest can be checked with `sha256sum --check --strict checksums/REFERENCE_SHA256SUMS.txt` (or `shasum -a 256 -c` on macOS). A `MODIFIED` line means the file bytes differ from the archived version — most often because line endings were converted (see Troubleshooting); never regenerate the manifest to hide it.
+
+## 4. Verify repository structure and metadata
+
+```bash
+python python/validate_repository.py
+```
+
+Expected: `REPOSITORY VALIDATION: PASS (11/11)`.
+
+## 5. Re-execute the complete computation
+
+```bash
+python python/reproduce.py
+```
+
+What happens, in order:
+
+| Step | Script (run inside `results/reproduced/workspace/`) | Produces | Manuscript items |
+|---|---|---|---|
+| 1 | `code/monitored_set_benchmark_v2.py` | `code/outputs/bench_arrays.npz` (closed-form screens + 1,002 FBS solves) | Sec. IV-B, IV-F, Fig. 6 |
+| 2 | `data_export/export_all_data.py` | 13 figure tables (`fig0N/*.csv`) | Fig. 1–6 |
+| 3 | `fig01/fig01.py` … `fig06/fig06.py` | figures (SVG/PDF/PNG) | Fig. 1–6 |
+| 4 | `validate_package.py` | `validation_report.json` (122 checks) | all |
+| 5 | `fig02/fig02a.py` | Fig. 2(a) panel | Fig. 2 |
+| 6 | `code/sensitivity_33bus_ms.py` | `code/outputs/sensitivity_ms.csv` | Table II, Sec. IV-C |
+| 7 | `code/run_csac_69bus_v2.py` | console log | Table I, Sec. IV-D |
+| 8 | `code/evcs_duty.py` | console log | Sec. IV-E |
+| 9 | `python/compare_reproduced_results.py` | `results/validation/reproduction_comparison.json` | — |
+
+Outputs are collected into `results/reproduced/` (tables, benchmark arrays, logs, `run_manifest.json` with the software versions) and `figures/regenerated/`. Nothing is written to `workflow/` or `results/reference/`.
+
+Expected final lines:
+
+```
+[PASS] canonical validate_package.py: 122/122
+REPRODUCTION COMPARISON: PASS
+```
+
+For v1.0.0 all 13 tables and all non-timing benchmark arrays were reproduced **bit-identically** on CPython 3.11, 3.12 and 3.13. Only the stored wall-clock timings (`t_path`, `t_ms`, `t_ac`) differ; they are reported, never compared.
+
+## 6. Re-check every number printed in the manuscript
+
+```bash
+python python/validate_manuscript_anchors.py
+```
+
+This recomputes 214 quantities directly from the engine — with its own statistics and its own instrumented AC bisection, independent of the figure-export layer — and compares them with values transcribed from the final manuscript (`data/published/manuscript_anchors.csv`). A value passes when it rounds to the printed value. Expected: `MANUSCRIPT ANCHORS: PASS (214/214)`.
+
+## 7. Independent tests and negative controls
+
+```bash
+python -m pytest -q tests
+```
+
+Expected: all tests pass (≈ 40 tests, < 1 min). The suite contains a second implementation of Eqs. (1)–(10), an LP check of Theorem 1, Lemma 1 tightness, Corollary 1, Propositions 1 and 3, feasibility/maximality certificates for all 256 AC bus-hours, and negative controls that corrupt disposable copies of the repository and require every validator to fail.
+
+## 8. Running the canonical workflow by hand (optional)
+
+The canonical driver can be run in place exactly as archived:
+
+```bash
+cd workflow
+python build_all_figures.py
+```
+
+It writes its outputs next to the scripts (these paths are git-ignored). Prefer `python/reproduce.py`, which keeps the canonical directory clean and performs the reference comparison.
+
+## 9. Steps that cannot be automated
+
+* The final composite manuscript figures (`figures/reference/manuscript_final/Fig1.svg` … `Fig6.svg`) were assembled manually in PowerPoint (`figures/source/figure_composition_source.pptx`) from the script-generated panels. Their data content is regenerated by step 3; their exact layout is not.
+* The manuscript's literature-based statements (e.g. consistency of the station profile with NHTS-derived arrival patterns) are not computational claims and are outside this package.
+
+## 10. Troubleshooting
+
+| Symptom | Likely cause | Action |
+|---|---|---|
+| `MODIFIED … (checksum did NOT match)` for text files | line endings converted to CRLF (e.g. `core.autocrlf=true`, editor, or a ZIP tool) | re-clone; `.gitattributes` forces LF. Do not regenerate the manifest |
+| `UNLISTED …` | an extra file was placed in a protected directory | remove it, or document it and regenerate the manifest deliberately (see CHANGELOG policy) |
+| `ModuleNotFoundError: numpy` | dependencies not installed in the active interpreter | `python -m pip install -r requirements.txt` |
+| `findfont: Font family ['Times New Roman'] not found` | font not installed | harmless; figures fall back to DejaVu Serif, data unchanged |
+| `REPRODUCTION COMPARISON: FAIL` | a numerical output differs from the reference | inspect `results/validation/reproduction_comparison.json`; report the environment from `results/reproduced/run_manifest.json`. Never overwrite `results/reference/` |
+| A manuscript anchor fails | engine or data changed, or the anchor table was edited | inspect `results/validation/manuscript_anchor_report.json`; do not relax tolerances or remove the anchor |
+| `FBS did not converge` | modified input data | restore the canonical data (checksum check) |

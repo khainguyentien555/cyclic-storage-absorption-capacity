@@ -1,0 +1,1135 @@
+{
+  "total_checks": 122,
+  "passed": 122,
+  "all_passed": true,
+  "by_group": {
+    "33-bus baseline": {
+      "passed": 11,
+      "total": 11
+    },
+    "monitored-set effect": {
+      "passed": 9,
+      "total": 9
+    },
+    "sensitivity": {
+      "passed": 30,
+      "total": 30
+    },
+    "69-bus": {
+      "passed": 22,
+      "total": 22
+    },
+    "EVCS duty": {
+      "passed": 7,
+      "total": 7
+    },
+    "sizing verdicts": {
+      "passed": 25,
+      "total": 25
+    },
+    "AC benchmark": {
+      "passed": 18,
+      "total": 18
+    }
+  },
+  "checks": [
+    {
+      "group": "33-bus baseline",
+      "check": "E_max (charger ceiling)",
+      "observed": 3.8,
+      "expected": 3.8,
+      "tolerance": 0.0005,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "33-bus baseline",
+      "check": "E_min at bus 18",
+      "observed": 2.659532,
+      "expected": 2.659532,
+      "tolerance": 1e-05,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "33-bus baseline",
+      "check": "E_min occurs at bus",
+      "observed": "18",
+      "expected": "18",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "33-bus baseline",
+      "check": "median CSAC",
+      "observed": 3.8,
+      "expected": 3.8,
+      "tolerance": 0.0005,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "33-bus baseline",
+      "check": "spread (%)",
+      "observed": 30.012315789473682,
+      "expected": 30.0,
+      "tolerance": 0.05,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "33-bus baseline",
+      "check": "bus 27 (charger-limited)",
+      "observed": 3.8,
+      "expected": 3.8,
+      "tolerance": 0.0005,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "33-bus baseline",
+      "check": "bus 16 (transition)",
+      "observed": 3.21633,
+      "expected": 3.21633,
+      "tolerance": 1e-05,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "33-bus baseline",
+      "check": "bus 18 (voltage-limited)",
+      "observed": 2.659532,
+      "expected": 2.659532,
+      "tolerance": 1e-05,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "33-bus baseline",
+      "check": "bus-18 CSAC, engine, pre-rounding",
+      "observed": 2.6595321047338913,
+      "expected": 2.6595321047,
+      "tolerance": 1e-09,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "33-bus baseline",
+      "check": "bus-18 CSAC displays as 2.660",
+      "observed": 2.66,
+      "expected": 2.66,
+      "tolerance": 0,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "33-bus baseline",
+      "check": "charger ceiling eta_c*P^B*|Omega|",
+      "observed": 3.8,
+      "expected": 3.8,
+      "tolerance": 0.0005,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "monitored-set effect",
+      "check": "max relaxation gap occurs at bus",
+      "observed": "12",
+      "expected": "12",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "monitored-set effect",
+      "check": "max relaxation gap",
+      "observed": 0.181784,
+      "expected": 0.181784,
+      "tolerance": 1e-05,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "monitored-set effect",
+      "check": "bus-16 relaxation gap",
+      "observed": 0.117908,
+      "expected": 0.117908,
+      "tolerance": 1e-05,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "monitored-set effect",
+      "check": "bus-16 candidate-only CSAC",
+      "observed": 3.334237,
+      "expected": 3.334237,
+      "tolerance": 1e-05,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "monitored-set effect",
+      "check": "buses where screens differ",
+      "observed": "13",
+      "expected": "13",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "monitored-set effect",
+      "check": "bus-18 gap vanishes (candidate is its own monitor)",
+      "observed": "True",
+      "expected": "True",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "monitored-set effect",
+      "check": "binding monitor set",
+      "observed": "[18, 33]",
+      "expected": "[18, 33]",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "monitored-set effect",
+      "check": "voltage-bound share of bus-hours",
+      "observed": 14.84375,
+      "expected": 14.84,
+      "tolerance": 0.02,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "monitored-set effect",
+      "check": "charger-bound share of bus-hours",
+      "observed": 85.15625,
+      "expected": 85.16,
+      "tolerance": 0.02,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "6 h: E_max",
+      "observed": 2.85,
+      "expected": 2.85,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "6 h: E_min",
+      "observed": 1.925374,
+      "expected": 1.925,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "6 h: bus 27",
+      "observed": 2.85,
+      "expected": 2.85,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "6 h: bus 16",
+      "observed": 2.326106,
+      "expected": 2.326,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "6 h: bus 18",
+      "observed": 1.925374,
+      "expected": 1.925,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "10 h: E_max",
+      "observed": 4.75,
+      "expected": 4.75,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "10 h: E_min",
+      "observed": 3.005751,
+      "expected": 3.006,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "10 h: bus 27",
+      "observed": 4.75,
+      "expected": 4.75,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "10 h: bus 16",
+      "observed": 3.639935,
+      "expected": 3.64,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "10 h: bus 18",
+      "observed": 3.005751,
+      "expected": 3.006,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "70%: E_max",
+      "observed": 3.8,
+      "expected": 3.8,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "70%: E_min",
+      "observed": 3.708298,
+      "expected": 3.708,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "70%: bus 27",
+      "observed": 3.8,
+      "expected": 3.8,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "70%: bus 16",
+      "observed": 3.8,
+      "expected": 3.8,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "70%: bus 18",
+      "observed": 3.708298,
+      "expected": 3.708,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "115%: E_max",
+      "observed": 3.8,
+      "expected": 3.8,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "115%: E_min",
+      "observed": 1.919678,
+      "expected": 1.92,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "115%: bus 27",
+      "observed": 3.485621,
+      "expected": 3.486,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "115%: bus 16",
+      "observed": 2.348759,
+      "expected": 2.349,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "115%: bus 18",
+      "observed": 1.919678,
+      "expected": 1.92,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "0.25 MW: E_max",
+      "observed": 1.9,
+      "expected": 1.9,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "0.25 MW: E_min",
+      "observed": 1.813442,
+      "expected": 1.813,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "0.25 MW: bus 27",
+      "observed": 1.9,
+      "expected": 1.9,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "0.25 MW: bus 16",
+      "observed": 1.84718,
+      "expected": 1.847,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "0.25 MW: bus 18",
+      "observed": 1.813442,
+      "expected": 1.813,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "1.00 MW: E_max",
+      "observed": 7.6,
+      "expected": 7.6,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "1.00 MW: E_min",
+      "observed": 2.659532,
+      "expected": 2.66,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "1.00 MW: bus 27",
+      "observed": 7.415785,
+      "expected": 7.416,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "1.00 MW: bus 16",
+      "observed": 3.253984,
+      "expected": 3.254,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "check": "1.00 MW: bus 18",
+      "observed": 2.659532,
+      "expected": 2.66,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "canonical base case converged",
+      "observed": "True",
+      "expected": "True",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "canonical min voltage",
+      "observed": 0.9091877300626539,
+      "expected": 0.90919,
+      "tolerance": 5e-05,
+      "unit": "p.u.",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "canonical min-voltage bus",
+      "observed": "65",
+      "expected": "65",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "canonical losses at rated load",
+      "observed": 224.99163046058567,
+      "expected": 225.0,
+      "tolerance": 1.0,
+      "unit": "kW",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "lambda=1.0: min background V (LinDistFlow)",
+      "observed": 0.95951,
+      "expected": 0.9595,
+      "tolerance": 0.001,
+      "unit": "p.u.",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "lambda=1.0: min background V (AC)",
+      "observed": 0.95778,
+      "expected": 0.9578,
+      "tolerance": 0.001,
+      "unit": "p.u.",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "lambda=1.0: full-MS gate (engine-derived)",
+      "observed": "PASS",
+      "expected": "PASS",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "lambda=1.0: candidates admissible (engine-derived)",
+      "observed": "68",
+      "expected": "68",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "lambda=1.0: violating buses (engine-derived)",
+      "observed": "",
+      "expected": "",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "lambda=1.0: planning domain",
+      "observed": "sizing",
+      "expected": "sizing",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "lambda=1.2: min background V (LinDistFlow)",
+      "observed": 0.94695,
+      "expected": 0.9469,
+      "tolerance": 0.001,
+      "unit": "p.u.",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "lambda=1.2: min background V (AC)",
+      "observed": 0.94435,
+      "expected": 0.9444,
+      "tolerance": 0.001,
+      "unit": "p.u.",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "lambda=1.2: full-MS gate (engine-derived)",
+      "observed": "FAIL",
+      "expected": "FAIL",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "lambda=1.2: candidates admissible (engine-derived)",
+      "observed": "63",
+      "expected": "63",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "lambda=1.2: violating buses (engine-derived)",
+      "observed": "61-65",
+      "expected": "61-65",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "lambda=1.2: planning domain",
+      "observed": "remediation",
+      "expected": "remediation",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "lambda=1.4: min background V (LinDistFlow)",
+      "observed": 0.93421,
+      "expected": 0.9342,
+      "tolerance": 0.001,
+      "unit": "p.u.",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "lambda=1.4: min background V (AC)",
+      "observed": 0.93054,
+      "expected": 0.9305,
+      "tolerance": 0.001,
+      "unit": "p.u.",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "lambda=1.4: full-MS gate (engine-derived)",
+      "observed": "FAIL",
+      "expected": "FAIL",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "lambda=1.4: candidates admissible (engine-derived)",
+      "observed": "61",
+      "expected": "61",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "lambda=1.4: violating buses (engine-derived)",
+      "observed": "59-65",
+      "expected": "59-65",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "69-bus",
+      "check": "lambda=1.4: planning domain",
+      "observed": "remediation",
+      "expected": "remediation",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "EVCS duty",
+      "check": "P_peak",
+      "observed": 0.8549999999999999,
+      "expected": 0.855,
+      "tolerance": 1e-06,
+      "unit": "MW",
+      "passed": true
+    },
+    {
+      "group": "EVCS duty",
+      "check": "P_cap = P_peak - P^B",
+      "observed": 0.355,
+      "expected": 0.355,
+      "tolerance": 1e-06,
+      "unit": "MW",
+      "passed": true
+    },
+    {
+      "group": "EVCS duty",
+      "check": "P_cap is derived, not tuned",
+      "observed": "True",
+      "expected": "True",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "EVCS duty",
+      "check": "peak BESS discharge equals PCS rating",
+      "observed": 0.4999999999999999,
+      "expected": 0.5,
+      "tolerance": 1e-09,
+      "unit": "MW",
+      "passed": true
+    },
+    {
+      "group": "EVCS duty",
+      "check": "E_dis",
+      "observed": 2.821052631578947,
+      "expected": 2.8211,
+      "tolerance": 0.001,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "EVCS duty",
+      "check": "daily station energy",
+      "observed": 8.1,
+      "expected": 8.1,
+      "tolerance": 1e-06,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "EVCS duty",
+      "check": "exported E_dis matches the shared module (CSV stores 6 dp)",
+      "observed": 2.821053,
+      "expected": 2.821052631578947,
+      "tolerance": 1e-06,
+      "unit": "MWh",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 27, duty 2.0: OR",
+      "observed": -47.4,
+      "expected": -47.4,
+      "tolerance": 0.06,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 27, duty 2.0: screen/AC verdict",
+      "observed": "pass/pass",
+      "expected": "pass/pass",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 16, duty 2.0: OR",
+      "observed": -37.8,
+      "expected": -37.8,
+      "tolerance": 0.06,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 16, duty 2.0: screen/AC verdict",
+      "observed": "pass/pass",
+      "expected": "pass/pass",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 18, duty 2.0: OR",
+      "observed": -24.8,
+      "expected": -24.8,
+      "tolerance": 0.06,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 18, duty 2.0: screen/AC verdict",
+      "observed": "pass/pass",
+      "expected": "pass/pass",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 27, duty 2.821: OR",
+      "observed": -25.8,
+      "expected": -25.8,
+      "tolerance": 0.06,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 27, duty 2.821: screen/AC verdict",
+      "observed": "pass/pass",
+      "expected": "pass/pass",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 16, duty 2.821: OR",
+      "observed": -12.3,
+      "expected": -12.3,
+      "tolerance": 0.06,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 16, duty 2.821: screen/AC verdict",
+      "observed": "pass/pass",
+      "expected": "pass/pass",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 18, duty 2.821: OR",
+      "observed": 6.1,
+      "expected": 6.1,
+      "tolerance": 0.06,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 18, duty 2.821: screen/AC verdict",
+      "observed": "fail/fail",
+      "expected": "fail/fail",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 27, duty 3.2: OR",
+      "observed": -15.8,
+      "expected": -15.8,
+      "tolerance": 0.06,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 27, duty 3.2: screen/AC verdict",
+      "observed": "pass/pass",
+      "expected": "pass/pass",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 16, duty 3.2: OR",
+      "observed": -0.5,
+      "expected": -0.5,
+      "tolerance": 0.06,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 16, duty 3.2: screen/AC verdict",
+      "observed": "pass/fail",
+      "expected": "pass/fail",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 18, duty 3.2: OR",
+      "observed": 20.3,
+      "expected": 20.3,
+      "tolerance": 0.06,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 18, duty 3.2: screen/AC verdict",
+      "observed": "fail/fail",
+      "expected": "fail/fail",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 27, duty 5.0: OR",
+      "observed": 31.6,
+      "expected": 31.6,
+      "tolerance": 0.06,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 27, duty 5.0: screen/AC verdict",
+      "observed": "fail/fail",
+      "expected": "fail/fail",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 16, duty 5.0: OR",
+      "observed": 55.5,
+      "expected": 55.5,
+      "tolerance": 0.06,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 16, duty 5.0: screen/AC verdict",
+      "observed": "fail/fail",
+      "expected": "fail/fail",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 18, duty 5.0: OR",
+      "observed": 88.0,
+      "expected": 88.0,
+      "tolerance": 0.06,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus 18, duty 5.0: screen/AC verdict",
+      "observed": "fail/fail",
+      "expected": "fail/fail",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "sizing verdicts",
+      "check": "bus-16 at 3.2 MWh is screen-pass / AC-fail",
+      "observed": "screen-pass / AC-fail",
+      "expected": "screen-pass / AC-fail",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "AC benchmark",
+      "check": "nonlinear AC solves, closed-form screen",
+      "observed": "0",
+      "expected": "0",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "AC benchmark",
+      "check": "nonlinear AC solves, benchmark",
+      "observed": "1002",
+      "expected": "1002",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "AC benchmark",
+      "check": "charger-limited buses",
+      "observed": "17",
+      "expected": "17",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "AC benchmark",
+      "check": "voltage-limited buses",
+      "observed": "15",
+      "expected": "15",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "AC benchmark",
+      "check": "charger-limited max |delta_E|",
+      "observed": 0.256,
+      "expected": 0.26,
+      "tolerance": 0.01,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "AC benchmark",
+      "check": "voltage-limited min delta_E",
+      "observed": 1.253,
+      "expected": 1.25,
+      "tolerance": 0.02,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "AC benchmark",
+      "check": "monitored-set mean delta_E",
+      "observed": 1.43628125,
+      "expected": 1.44,
+      "tolerance": 0.02,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "AC benchmark",
+      "check": "monitored-set max delta_E",
+      "observed": 7.78,
+      "expected": 7.78,
+      "tolerance": 0.02,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "AC benchmark",
+      "check": "monitored-set max delta_E at bus",
+      "observed": "17",
+      "expected": "17",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "AC benchmark",
+      "check": "candidate-only mean delta_E",
+      "observed": 2.5025312499999997,
+      "expected": 2.5,
+      "tolerance": 0.02,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "AC benchmark",
+      "check": "candidate-only max delta_E",
+      "observed": 9.904,
+      "expected": 9.9,
+      "tolerance": 0.02,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "AC benchmark",
+      "check": "candidate-only max delta_E at bus",
+      "observed": "16",
+      "expected": "16",
+      "tolerance": null,
+      "unit": "",
+      "passed": true
+    },
+    {
+      "group": "AC benchmark",
+      "check": "bus-16 candidate-only delta_E",
+      "observed": 9.904,
+      "expected": 9.9,
+      "tolerance": 0.02,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "AC benchmark",
+      "check": "bus-16 monitored-set delta_E (linearization share)",
+      "observed": 6.601,
+      "expected": 6.6,
+      "tolerance": 0.02,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "AC benchmark",
+      "check": "bus-16 relaxation share = candidate - monitored",
+      "observed": 3.303,
+      "expected": 3.3,
+      "tolerance": 0.02,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "AC benchmark",
+      "check": "bus-18 delta_E (pure linearization)",
+      "observed": 7.646,
+      "expected": 7.65,
+      "tolerance": 0.02,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "AC benchmark",
+      "check": "bus-18 relaxation share is zero",
+      "observed": 0.0,
+      "expected": 0.0,
+      "tolerance": 1e-06,
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "group": "AC benchmark",
+      "check": "bus-27 delta_E (charger-limited, exact)",
+      "observed": 0.0,
+      "expected": 0.0,
+      "tolerance": 1e-06,
+      "unit": "%",
+      "passed": true
+    }
+  ]
+}

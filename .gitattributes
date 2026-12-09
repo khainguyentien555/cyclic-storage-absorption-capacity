@@ -1,2 +1,27 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Normalise every text file to LF in the repository AND in working trees, on all
+# platforms. Required because checksums/REFERENCE_SHA256SUMS.txt records LF bytes.
+* text=auto eol=lf
+
+*.py    text eol=lf
+*.md    text eol=lf
+*.csv   text eol=lf
+*.json  text eol=lf
+*.txt   text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.cff   text eol=lf
+*.bib   text eol=lf
+VERSION text eol=lf
+
+# Binary research artifacts: never normalise, never diff as text.
+# SVG files are stored byte-exact (some contain CRLF from the authoring tool).
+*.svg   binary
+*.npz   binary
+*.png   binary
+*.jpg   binary
+*.pdf   binary
+*.pptx  binary
+*.xlsx  binary
+*.mat   binary
+*.pwb   binary
+*.zip   binary

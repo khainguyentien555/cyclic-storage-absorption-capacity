@@ -1,0 +1,8 @@
+# Runtime and test dependencies of the CSAC reproducibility package.
+# Ranges cover the versions actually tested for v1.0.0 (see environment/ENVIRONMENT.md);
+# the exact environment used for the release validation is environment/requirements-lock.txt.
+numpy>=2.4,<3
+pandas>=3.0,<4
+matplotlib>=3.11,<4
+scipy>=1.17,<2        # used only by tests/test_theorem_and_propositions.py (LP cross-check)
+pytest>=9.0,<10       # test runner

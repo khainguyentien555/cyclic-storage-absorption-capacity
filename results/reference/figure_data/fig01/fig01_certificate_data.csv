@@ -1,0 +1,5 @@
+quantity,value_mwh,role
+E_csac_bus18,2.659532,monitored-set recovery bound
+E_dis_recoverable_example,2.0,duty <= bound -> recoverable
+E_dis_infeasible_example,3.2,duty > bound -> recovery-infeasible
+charger_ceiling,3.8,eta_c*P^B*|Omega_rec|

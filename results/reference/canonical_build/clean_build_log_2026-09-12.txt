@@ -1,0 +1,121 @@
+
+=== Stage 1/4  numerical artifacts ======================
+  $ code/monitored_set_benchmark_v2.py
+========================================================================================
+IEEE 33-bus | V0=1.02 pu | full monitored set primary | deltaE = (E_screen - E_AC)/E_screen
+========================================================================================
+Nonlinear AC solves — closed-form screens : 0
+Nonlinear AC solves — AC benchmark        : 1002
+Runtime — path-based closed form          :     3.4 ms
+Runtime — monitored-set closed form       :     7.2 ms
+Runtime — AC benchmark (32 buses x 8 h)   :    0.44 s
+Ratio   — AC benchmark / monitored-set closed form :     62 x
+Ratio   — AC benchmark / full analytical pipeline  :     42 x
+
+ Bus   E_path     E_MS     E_AC  dE_path%   dE_MS%
+   2   3.8000   3.8000   3.8000     0.00%    0.00%
+   3   3.8000   3.8000   3.8000     0.00%    0.00%
+   4   3.8000   3.8000   3.8000     0.00%    0.00%
+   5   3.8000   3.8000   3.8000     0.00%    0.00%
+   6   3.8000   3.8000   3.8000     0.00%    0.00%
+   7   3.8000   3.8000   3.8000     0.00%    0.00%
+   8   3.8000   3.8000   3.7903     0.26%    0.26%
+   9   3.8000   3.7343   3.6729     3.34%    1.64%
+  10   3.8000   3.6509   3.6015     5.22%    1.35%
+  11   3.8000   3.6388   3.5913     5.49%    1.31%
+  12   3.8000   3.6182   3.5616     6.27%    1.57%
+  13   3.6656   3.4874   3.4150     6.84%    2.08%
+  14   3.5736   3.4426   3.3250     6.96%    3.42%
+  15   3.4903   3.3556   3.2104     8.02%    4.33%
+  16   3.3342   3.2163   3.0040     9.90%    6.60%
+  17   2.8843   2.8480   2.6264     8.94%    7.78%
+  18   2.6595   2.6595   2.4562     7.65%    7.65%
+  19   3.8000   3.8000   3.8000     0.00%    0.00%
+  20   3.8000   3.8000   3.8000     0.00%    0.00%
+  21   3.8000   3.8000   3.8000     0.00%    0.00%
+  22   3.8000   3.8000   3.8000     0.00%    0.00%
+  23   3.8000   3.8000   3.8000     0.00%    0.00%
+  24   3.8000   3.8000   3.8000     0.00%    0.00%
+  25   3.8000   3.8000   3.8000     0.00%    0.00%
+  26   3.8000   3.8000   3.8000     0.00%    0.00%
+  27   3.8000   3.8000   3.8000     0.00%    0.00%
+  28   3.8000   3.8000   3.7991     0.02%    0.02%
+  29   3.8000   3.7738   3.7133     2.28%    1.61%
+  30   3.8000   3.7284   3.6738     3.32%    1.46%
+  31   3.6828   3.6627   3.6168     1.79%    1.25%
+  32   3.6505   3.6460   3.5903     1.65%    1.53%
+  33   3.6295   3.6295   3.5528     2.11%    2.11%
+----------------------------------------------------
+deltaE path : max 9.90%  mean 2.50%
+deltaE MS   : max 7.78%  mean 1.44%
+charger-limited buses (E_MS at ceiling): 17/32, max |deltaE_MS| among them: 0.26%
+voltage-limited buses                  : 15/32, deltaE_MS range: 1.25%..7.78%
+
+Saved: /home/claude/final_figures/code/outputs/bench_arrays.npz
+
+Sizing table (monitored-set CSAC primary; E in MWh; OR=(Edis-E)/E):
+ Edis  Bus    E_MS    E_AC    OR_MS   screen  AC-corr
+  2.0   27   3.800   3.800   -47.4%     pass     pass
+  2.0   16   3.216   3.004   -37.8%     pass     pass
+  2.0   18   2.660   2.456   -24.8%     pass     pass
+  3.2   27   3.800   3.800   -15.8%     pass     pass
+  3.2   16   3.216   3.004    -0.5%     pass     FAIL
+  3.2   18   2.660   2.456    20.3%     FAIL     FAIL
+  5.0   27   3.800   3.800    31.6%     FAIL     FAIL
+  5.0   16   3.216   3.004    55.5%     FAIL     FAIL
+  5.0   18   2.660   2.456    88.0%     FAIL     FAIL
+
+=== Stage 2/4  figure data export =======================
+  $ data_export/export_all_data.py
+Exporting figure data from /home/claude/final_figures/code
+  fig01/fig01_headroom_data.csv  (8 rows)
+  fig01/fig01_certificate_data.csv  (4 rows)
+  fig02/fig02_panel_a_data.csv  (32 rows)
+  fig02/fig02_panel_b_data.csv  (256 rows)
+  [audit] max relaxation gap = 0.181784 MWh at bus 12 | bus-16 gap = 0.117908 MWh
+  fig03/fig03_data.csv  (288 rows)
+  [audit] lambda=1.0: full-MS gate PASS, 68/68 candidates admissible
+  [audit] lambda=1.2: full-MS gate FAIL, 63/68 candidates admissible, violating buses 61-65
+  [audit] lambda=1.4: full-MS gate FAIL, 61/68 candidates admissible, violating buses 59-65
+  fig04/fig04_panel_a_data.csv  (204 rows)
+  fig04/fig04_panel_b_data.csv  (3 rows)
+  fig05/fig05_station_duty.csv  (8 rows)
+  [audit] EVCS duty derived: P_peak=0.855 MW, P_cap=0.355 MW, E_dis=2.8211 MWh
+  fig05/fig05_panel_a_data.csv  (3 rows)
+  fig05/fig05_duties.csv  (4 rows)
+  fig05/fig05_panel_b_data.csv  (12 rows)
+  fig06/fig06_data.csv  (32 rows)
+  fig06/fig06_solve_counts.csv  (2 rows)
+Data export complete.
+
+=== Stage 3/4  figure builds ============================
+  $ fig01/fig01.py
+  wrote fig01/fig01_final.svg/.pdf/.png
+  $ fig02/fig02.py
+  wrote fig02/fig02_final.svg/.pdf/.png
+  $ fig03/fig03.py
+  wrote fig03/fig03_final.svg/.pdf/.png
+  $ fig04/fig04.py
+  wrote fig04/fig04_final.svg/.pdf/.png
+  $ fig05/fig05.py
+  wrote fig05/fig05_final.svg/.pdf/.png
+  $ fig06/fig06.py
+  wrote fig06/fig06_final.svg/.pdf/.png
+
+=== Stage 4/4  anchor validation ========================
+  $ ./validate_package.py
+
+CSAC figure package — anchor validation
+==============================================================
+   11/11  33-bus baseline
+    9/9   monitored-set effect
+   30/30  sensitivity
+   22/22  69-bus
+    7/7   EVCS duty
+   25/25  sizing verdicts
+   18/18  AC benchmark
+==============================================================
+122/122 checks PASS
+validation_report.json written
+
+Build complete: numerical artifacts, CSVs, six figures, all anchors validated.

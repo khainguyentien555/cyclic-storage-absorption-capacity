@@ -1,0 +1,80 @@
+# Release validation — cpython-3.13
+# date_utc: 2026-12-09T07:49:50Z
+# python: 3.13.18 Linux-6.18.44-fc-v1422-x86_64-with-glibc2.39
+# packages: numpy 2.5.5 pandas 3.1.2 matplotlib 3.11.2 scipy 1.18.1 pytest 9.2.0
+
+$ python python/verify_checksums.py
+CHECKSUM VALIDATION: PASS — 97/97 files verified, 0 unlisted in scope
+[exit 0]
+
+$ python python/validate_repository.py
+[PASS] S1 required files (50/50)
+[PASS] S2 version consistency (v1.0.0)
+[PASS] S3 input-data invariants ieee33: 33 buses, 32 branches, connected=True, A7 nonneg loads=True; ieee69: 69 buses, 68 branches, connected=True, A7 nonneg loads=True; 24-h profile complete=True
+[PASS] S4 reference tables readable (13 tables)
+[PASS] S5 manuscript-anchor table (214 anchors)
+[PASS] S6 data mirrors == canonical modules DATA MIRROR CHECK: PASS (7/7 match)
+[PASS] S7 workflow references exist 
+[PASS] S8 internal Markdown links 
+[PASS] S9 file-size limits largest: figures/reference/generated/fig01_final.png (438 KiB)
+[PASS] S10 no private paths / credentials 
+[PASS] S11 reference/replay separation replay writes only to results/reproduced/ and figures/regenerated/
+REPOSITORY VALIDATION: PASS (11/11)
+[exit 0]
+
+$ python python/reproduce.py
+[PASS] build_all_figures.py  (18.8 s)
+[PASS] fig02/fig02a.py  (2.5 s)
+[PASS] code/sensitivity_33bus_ms.py  (0.3 s)
+[PASS] code/run_csac_69bus_v2.py  (0.3 s)
+[PASS] code/evcs_duty.py  (0.1 s)
+Run manifest: results/reproduced/run_manifest.json
+[PASS] fig01/fig01_certificate_data.csv         max|diff|=0  byte-identical=True
+[PASS] fig01/fig01_headroom_data.csv            max|diff|=0  byte-identical=True
+[PASS] fig02/fig02_panel_a_data.csv             max|diff|=0  byte-identical=True
+[PASS] fig02/fig02_panel_b_data.csv             max|diff|=0  byte-identical=True
+[PASS] fig03/fig03_data.csv                     max|diff|=0  byte-identical=True
+[PASS] fig04/fig04_panel_a_data.csv             max|diff|=0  byte-identical=True
+[PASS] fig04/fig04_panel_b_data.csv             max|diff|=0  byte-identical=True
+[PASS] fig05/fig05_duties.csv                   max|diff|=0  byte-identical=True
+[PASS] fig05/fig05_panel_a_data.csv             max|diff|=0  byte-identical=True
+[PASS] fig05/fig05_panel_b_data.csv             max|diff|=0  byte-identical=True
+[PASS] fig05/fig05_station_duty.csv             max|diff|=0  byte-identical=True
+[PASS] fig06/fig06_data.csv                     max|diff|=0  byte-identical=True
+[PASS] fig06/fig06_solve_counts.csv             max|diff|=0  byte-identical=True
+[PASS] bench_arrays.npz:buses     max|diff|=0
+[PASS] bench_arrays.npz:E_path    max|diff|=0
+[PASS] bench_arrays.npz:E_ms      max|diff|=0
+[PASS] bench_arrays.npz:E_ac      max|diff|=0
+[PASS] bench_arrays.npz:P_ac      max|diff|=0
+[PASS] bench_arrays.npz:P_abs_ms  max|diff|=0
+[PASS] bench_arrays.npz:fbs_calls max|diff|=0
+[INFO] timings (s, not compared): reference t_ac=0.444, reproduced t_ac=0.571
+[PASS] canonical validate_package.py: 122/122
+REPRODUCTION COMPARISON: PASS
+[exit 0]
+
+$ python python/validate_manuscript_anchors.py
+Manuscript-anchor validation (expected = final manuscript; observed = fresh engine run)
+====================================================================================
+   23/23   Table I
+   21/21   Sec. IV-B / Fig. 2(a)
+  102/102  Table II
+    8/8    Sec. IV-C
+   16/16   Sec. IV-D / Fig. 4
+    9/9    Sec. IV-E / Eq. (13)
+   17/17   Sec. IV-E / Fig. 5
+   18/18   Sec. IV-F / Fig. 6
+====================================================================================
+MANUSCRIPT ANCHORS: PASS (214/214) — engine recomputation 1.18 s
+[exit 0]
+
+$ python -m pytest -q -p no:cacheprovider tests
+..........................................                               [100%]
+42 passed in 8.51s
+[exit 0]
+
+$ python python/verify_checksums.py   # after replay
+CHECKSUM VALIDATION: PASS — 97/97 files verified, 0 unlisted in scope
+[exit 0]
+# OVERALL: PASS

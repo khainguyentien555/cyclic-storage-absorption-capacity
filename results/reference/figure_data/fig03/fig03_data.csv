@@ -1,0 +1,289 @@
+scenario_family,scenario,candidate_bus,csac_mwh
+recovery_window,6 h,2,2.85
+recovery_window,6 h,3,2.85
+recovery_window,6 h,4,2.85
+recovery_window,6 h,5,2.85
+recovery_window,6 h,6,2.85
+recovery_window,6 h,7,2.85
+recovery_window,6 h,8,2.85
+recovery_window,6 h,9,2.784284
+recovery_window,6 h,10,2.700892
+recovery_window,6 h,11,2.68885
+recovery_window,6 h,12,2.668216
+recovery_window,6 h,13,2.537433
+recovery_window,6 h,14,2.492624
+recovery_window,6 h,15,2.427983
+recovery_window,6 h,16,2.326106
+recovery_window,6 h,17,2.061799
+recovery_window,6 h,18,1.925374
+recovery_window,6 h,19,2.85
+recovery_window,6 h,20,2.85
+recovery_window,6 h,21,2.85
+recovery_window,6 h,22,2.85
+recovery_window,6 h,23,2.85
+recovery_window,6 h,24,2.85
+recovery_window,6 h,25,2.85
+recovery_window,6 h,26,2.85
+recovery_window,6 h,27,2.85
+recovery_window,6 h,28,2.85
+recovery_window,6 h,29,2.823836
+recovery_window,6 h,30,2.778363
+recovery_window,6 h,31,2.712677
+recovery_window,6 h,32,2.696019
+recovery_window,6 h,33,2.679521
+recovery_window,8 h,2,3.8
+recovery_window,8 h,3,3.8
+recovery_window,8 h,4,3.8
+recovery_window,8 h,5,3.8
+recovery_window,8 h,6,3.8
+recovery_window,8 h,7,3.8
+recovery_window,8 h,8,3.8
+recovery_window,8 h,9,3.734284
+recovery_window,8 h,10,3.650892
+recovery_window,8 h,11,3.63885
+recovery_window,8 h,12,3.618216
+recovery_window,8 h,13,3.487433
+recovery_window,8 h,14,3.442624
+recovery_window,8 h,15,3.355562
+recovery_window,8 h,16,3.21633
+recovery_window,8 h,17,2.847976
+recovery_window,8 h,18,2.659532
+recovery_window,8 h,19,3.8
+recovery_window,8 h,20,3.8
+recovery_window,8 h,21,3.8
+recovery_window,8 h,22,3.8
+recovery_window,8 h,23,3.8
+recovery_window,8 h,24,3.8
+recovery_window,8 h,25,3.8
+recovery_window,8 h,26,3.8
+recovery_window,8 h,27,3.8
+recovery_window,8 h,28,3.8
+recovery_window,8 h,29,3.773836
+recovery_window,8 h,30,3.728363
+recovery_window,8 h,31,3.662677
+recovery_window,8 h,32,3.646019
+recovery_window,8 h,33,3.629521
+recovery_window,10 h,2,4.75
+recovery_window,10 h,3,4.75
+recovery_window,10 h,4,4.75
+recovery_window,10 h,5,4.75
+recovery_window,10 h,6,4.75
+recovery_window,10 h,7,4.75
+recovery_window,10 h,8,4.701892
+recovery_window,10 h,9,4.528404
+recovery_window,10 h,10,4.379991
+recovery_window,10 h,11,4.358559
+recovery_window,10 h,12,4.290775
+recovery_window,10 h,13,4.022154
+recovery_window,10 h,14,3.939756
+recovery_window,10 h,15,3.817276
+recovery_window,10 h,16,3.639935
+recovery_window,10 h,17,3.218727
+recovery_window,10 h,18,3.005751
+recovery_window,10 h,19,4.75
+recovery_window,10 h,20,4.75
+recovery_window,10 h,21,4.75
+recovery_window,10 h,22,4.75
+recovery_window,10 h,23,4.75
+recovery_window,10 h,24,4.75
+recovery_window,10 h,25,4.75
+recovery_window,10 h,26,4.75
+recovery_window,10 h,27,4.75
+recovery_window,10 h,28,4.72592
+recovery_window,10 h,29,4.619202
+recovery_window,10 h,30,4.536206
+recovery_window,10 h,31,4.416318
+recovery_window,10 h,32,4.362888
+recovery_window,10 h,33,4.309547
+load_scaling,70%,2,3.8
+load_scaling,70%,3,3.8
+load_scaling,70%,4,3.8
+load_scaling,70%,5,3.8
+load_scaling,70%,6,3.8
+load_scaling,70%,7,3.8
+load_scaling,70%,8,3.8
+load_scaling,70%,9,3.8
+load_scaling,70%,10,3.8
+load_scaling,70%,11,3.8
+load_scaling,70%,12,3.8
+load_scaling,70%,13,3.8
+load_scaling,70%,14,3.8
+load_scaling,70%,15,3.8
+load_scaling,70%,16,3.8
+load_scaling,70%,17,3.743014
+load_scaling,70%,18,3.708298
+load_scaling,70%,19,3.8
+load_scaling,70%,20,3.8
+load_scaling,70%,21,3.8
+load_scaling,70%,22,3.8
+load_scaling,70%,23,3.8
+load_scaling,70%,24,3.8
+load_scaling,70%,25,3.8
+load_scaling,70%,26,3.8
+load_scaling,70%,27,3.8
+load_scaling,70%,28,3.8
+load_scaling,70%,29,3.8
+load_scaling,70%,30,3.8
+load_scaling,70%,31,3.8
+load_scaling,70%,32,3.8
+load_scaling,70%,33,3.8
+load_scaling,100%,2,3.8
+load_scaling,100%,3,3.8
+load_scaling,100%,4,3.8
+load_scaling,100%,5,3.8
+load_scaling,100%,6,3.8
+load_scaling,100%,7,3.8
+load_scaling,100%,8,3.8
+load_scaling,100%,9,3.734284
+load_scaling,100%,10,3.650892
+load_scaling,100%,11,3.63885
+load_scaling,100%,12,3.618216
+load_scaling,100%,13,3.487433
+load_scaling,100%,14,3.442624
+load_scaling,100%,15,3.355562
+load_scaling,100%,16,3.21633
+load_scaling,100%,17,2.847976
+load_scaling,100%,18,2.659532
+load_scaling,100%,19,3.8
+load_scaling,100%,20,3.8
+load_scaling,100%,21,3.8
+load_scaling,100%,22,3.8
+load_scaling,100%,23,3.8
+load_scaling,100%,24,3.8
+load_scaling,100%,25,3.8
+load_scaling,100%,26,3.8
+load_scaling,100%,27,3.8
+load_scaling,100%,28,3.8
+load_scaling,100%,29,3.773836
+load_scaling,100%,30,3.728363
+load_scaling,100%,31,3.662677
+load_scaling,100%,32,3.646019
+load_scaling,100%,33,3.629521
+load_scaling,115%,2,3.8
+load_scaling,115%,3,3.8
+load_scaling,115%,4,3.688272
+load_scaling,115%,5,3.58436
+load_scaling,115%,6,3.485621
+load_scaling,115%,7,3.472763
+load_scaling,115%,8,3.438297
+load_scaling,115%,9,3.365016
+load_scaling,115%,10,3.260081
+load_scaling,115%,11,3.244928
+load_scaling,115%,12,3.218964
+load_scaling,115%,13,2.926142
+load_scaling,115%,14,2.756442
+load_scaling,115%,15,2.560064
+load_scaling,115%,16,2.348759
+load_scaling,115%,17,2.055698
+load_scaling,115%,18,1.919678
+load_scaling,115%,19,3.8
+load_scaling,115%,20,3.8
+load_scaling,115%,21,3.8
+load_scaling,115%,22,3.8
+load_scaling,115%,23,3.8
+load_scaling,115%,24,3.8
+load_scaling,115%,25,3.8
+load_scaling,115%,26,3.485621
+load_scaling,115%,27,3.485621
+load_scaling,115%,28,3.485621
+load_scaling,115%,29,3.477767
+load_scaling,115%,30,3.419309
+load_scaling,115%,31,3.3266
+load_scaling,115%,32,3.303088
+load_scaling,115%,33,3.249405
+charger_rating,0.25 MW,2,1.9
+charger_rating,0.25 MW,3,1.9
+charger_rating,0.25 MW,4,1.9
+charger_rating,0.25 MW,5,1.9
+charger_rating,0.25 MW,6,1.9
+charger_rating,0.25 MW,7,1.9
+charger_rating,0.25 MW,8,1.9
+charger_rating,0.25 MW,9,1.9
+charger_rating,0.25 MW,10,1.9
+charger_rating,0.25 MW,11,1.9
+charger_rating,0.25 MW,12,1.9
+charger_rating,0.25 MW,13,1.895623
+charger_rating,0.25 MW,14,1.879235
+charger_rating,0.25 MW,15,1.863794
+charger_rating,0.25 MW,16,1.84718
+charger_rating,0.25 MW,17,1.824137
+charger_rating,0.25 MW,18,1.813442
+charger_rating,0.25 MW,19,1.9
+charger_rating,0.25 MW,20,1.9
+charger_rating,0.25 MW,21,1.9
+charger_rating,0.25 MW,22,1.9
+charger_rating,0.25 MW,23,1.9
+charger_rating,0.25 MW,24,1.9
+charger_rating,0.25 MW,25,1.9
+charger_rating,0.25 MW,26,1.9
+charger_rating,0.25 MW,27,1.9
+charger_rating,0.25 MW,28,1.9
+charger_rating,0.25 MW,29,1.9
+charger_rating,0.25 MW,30,1.9
+charger_rating,0.25 MW,31,1.9
+charger_rating,0.25 MW,32,1.9
+charger_rating,0.25 MW,33,1.9
+charger_rating,0.50 MW,2,3.8
+charger_rating,0.50 MW,3,3.8
+charger_rating,0.50 MW,4,3.8
+charger_rating,0.50 MW,5,3.8
+charger_rating,0.50 MW,6,3.8
+charger_rating,0.50 MW,7,3.8
+charger_rating,0.50 MW,8,3.8
+charger_rating,0.50 MW,9,3.734284
+charger_rating,0.50 MW,10,3.650892
+charger_rating,0.50 MW,11,3.63885
+charger_rating,0.50 MW,12,3.618216
+charger_rating,0.50 MW,13,3.487433
+charger_rating,0.50 MW,14,3.442624
+charger_rating,0.50 MW,15,3.355562
+charger_rating,0.50 MW,16,3.21633
+charger_rating,0.50 MW,17,2.847976
+charger_rating,0.50 MW,18,2.659532
+charger_rating,0.50 MW,19,3.8
+charger_rating,0.50 MW,20,3.8
+charger_rating,0.50 MW,21,3.8
+charger_rating,0.50 MW,22,3.8
+charger_rating,0.50 MW,23,3.8
+charger_rating,0.50 MW,24,3.8
+charger_rating,0.50 MW,25,3.8
+charger_rating,0.50 MW,26,3.8
+charger_rating,0.50 MW,27,3.8
+charger_rating,0.50 MW,28,3.8
+charger_rating,0.50 MW,29,3.773836
+charger_rating,0.50 MW,30,3.728363
+charger_rating,0.50 MW,31,3.662677
+charger_rating,0.50 MW,32,3.646019
+charger_rating,0.50 MW,33,3.629521
+charger_rating,1.00 MW,2,7.6
+charger_rating,1.00 MW,3,7.6
+charger_rating,1.00 MW,4,7.6
+charger_rating,1.00 MW,5,7.6
+charger_rating,1.00 MW,6,7.426199
+charger_rating,1.00 MW,7,7.364063
+charger_rating,1.00 MW,8,7.197056
+charger_rating,1.00 MW,9,6.759537
+charger_rating,1.00 MW,10,5.742085
+charger_rating,1.00 MW,11,5.529907
+charger_rating,1.00 MW,12,5.166354
+charger_rating,1.00 MW,13,4.107536
+charger_rating,1.00 MW,14,3.818791
+charger_rating,1.00 MW,15,3.546727
+charger_rating,1.00 MW,16,3.253984
+charger_rating,1.00 MW,17,2.847976
+charger_rating,1.00 MW,18,2.659532
+charger_rating,1.00 MW,19,7.6
+charger_rating,1.00 MW,20,7.6
+charger_rating,1.00 MW,21,7.6
+charger_rating,1.00 MW,22,7.6
+charger_rating,1.00 MW,23,7.6
+charger_rating,1.00 MW,24,7.6
+charger_rating,1.00 MW,25,7.6
+charger_rating,1.00 MW,26,7.426199
+charger_rating,1.00 MW,27,7.415785
+charger_rating,1.00 MW,28,7.111369
+charger_rating,1.00 MW,29,6.746232
+charger_rating,1.00 MW,30,6.306259
+charger_rating,1.00 MW,31,5.279316
+charger_rating,1.00 MW,32,5.018877
+charger_rating,1.00 MW,33,4.76094

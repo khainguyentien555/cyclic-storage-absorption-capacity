@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: >-
+  If you use this reproducibility package, please cite the associated research
+  article (preferred citation below) and the specific package version you used.
+  The article is currently under review; bibliographic details will be completed
+  after acceptance.
+type: software
+title: "Cyclic Storage Absorption Capacity (CSAC) — Reproducibility Package"
+abstract: >-
+  Code, input data, frozen numerical reference results, figure-generation
+  scripts and validation tooling for the cyclic storage absorption capacity
+  (CSAC) certificate: the maximum energy that a radial distribution feeder can
+  restore to a battery energy storage system at a candidate bus over a recovery
+  window under voltage, branch, transformer and converter limits. Covers the
+  IEEE 33-bus and IEEE 69-bus studies, the 1,002-solve nonlinear AC benchmark
+  and all six manuscript figures.
+version: "1.0.0"
+authors:
+  - family-names: "Nguyen"
+    given-names: "Tien-Khai"
+    affiliation: "Ho Chi Minh City University of Technology and Engineering"
+repository-code: "https://github.com/khainguyentien555/cyclic-storage-absorption-capacity"
+url: "https://github.com/khainguyentien555/cyclic-storage-absorption-capacity"
+keywords:
+  - battery energy storage
+  - cyclic recovery feasibility
+  - distribution network planning
+  - EV fast charging
+  - LinDistFlow
+  - storage absorption capacity
+  - reproducibility
+preferred-citation:
+  type: article
+  status: submitted
+  title: "Cyclic Storage Absorption Capacity Bounds for Feeder-Constrained BESS Sizing in EV Fast-Charging Stations"
+  authors:
+    - family-names: "Nguyen"
+      given-names: "Tien-Khai"
+      affiliation: "Ho Chi Minh City University of Technology and Engineering"
+    - family-names: "Le"
+      given-names: "Thi-Minh-Chau"
+      affiliation: "Hanoi University of Science and Technology"
+    - family-names: "Le"
+      given-names: "Trong-Nghia"
+      affiliation: "Ho Chi Minh City University of Technology and Engineering"
+    - family-names: "Nguyen"
+      given-names: "Hoang-Minh-Vu"
+      affiliation: "University of Architecture Ho Chi Minh City"
+  journal: "IEEE Transactions on Smart Grid"

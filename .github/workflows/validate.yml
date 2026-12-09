@@ -1,0 +1,112 @@
+name: Computational reproduction and validation
+
+# Re-executes the complete Python workflow of the CSAC study from a clean
+# checkout (1,002 nonlinear AC solves, all figure tables, Table II, IEEE 69-bus
+# study, station duty, six figures), compares every numerical output with the
+# frozen references, re-checks 214 manuscript-transcribed anchors, verifies the
+# archival SHA-256 manifest and runs the independent and negative-control tests.
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  reproduce:
+    name: ${{ matrix.os }} / Python ${{ matrix.python }} (${{ matrix.deps }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-24.04, python: "3.12", deps: lock }
+          - { os: ubuntu-24.04, python: "3.11", deps: ranges }
+          - { os: ubuntu-24.04, python: "3.13", deps: ranges }
+          - { os: windows-latest, python: "3.12", deps: lock }
+    env:
+      MPLBACKEND: Agg
+      PYTHONUTF8: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: Verify archival SHA-256 manifest and coverage
+        run: python python/verify_checksums.py
+
+      - name: Install dependencies (exact lock)
+        if: matrix.deps == 'lock'
+        run: python -m pip install -r environment/requirements-lock.txt
+
+      - name: Install dependencies (tested ranges)
+        if: matrix.deps == 'ranges'
+        run: python -m pip install -r requirements.txt
+
+      - name: Record environment
+        run: |
+          python --version
+          python -m pip freeze
+
+      - name: Structural, metadata and hygiene validation
+        run: python python/validate_repository.py
+
+      - name: End-to-end computational replay and reference comparison
+        run: python python/reproduce.py
+
+      - name: Manuscript-anchor validation (independent expected values)
+        run: python python/validate_manuscript_anchors.py
+
+      - name: Independent re-implementation, theorem checks, AC certificates, negative controls
+        run: python -m pytest -q -p no:cacheprovider tests
+
+      - name: Upload replay evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        with:
+          name: replay-evidence-${{ matrix.os }}-py${{ matrix.python }}
+          path: |
+            results/reproduced/run_manifest.json
+            results/reproduced/logs/
+            results/reproduced/tables/
+            results/validation/*.json
+            figures/regenerated/
+          retention-days: 30
+
+  citation-metadata:
+    name: Citation File Format schema
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Validate CITATION.cff against the CFF 1.2.0 schema
+        run: |
+          python -m pip install "cffconvert==2.0.0"
+          cffconvert --validate -i CITATION.cff

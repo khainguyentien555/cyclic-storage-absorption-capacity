@@ -1,0 +1,9 @@
+quantity,value
+P_station_mw,0.8999999999999999
+P_peak_mw,0.8549999999999999
+P_B_mw,0.5
+P_cap_mw,0.355
+peak_bess_discharge_mw,0.4999999999999999
+eta_D,0.95
+daily_station_energy_mwh,8.1
+E_dis_mwh,2.821053
